@@ -40,4 +40,4 @@ def api_playlist() -> Response:
         for th in h_obj.get("thomons") or []:
             th["youtube_url"] = th.get("youtube_cdn") or ""
             th["story_url"] = th.get("story_cdn") or ""
-    return JSONResponse(data, headers={"Cache-Control": "public, max-age=3600"})
+    return JSONResponse(data, headers={"Cache-Control": "no-cache, must-revalidate"})

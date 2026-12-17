@@ -307,7 +307,7 @@
       <div class="brand">🎬 قائمة الفيديو</div>
       <div class="hizb-tabs" id="hizb-tabs"></div>
       <div class="top-actions">
-        <button class="ctl-pill on" id="btn-auto" title="تشغيل الثمن التالي تلقائياً بعد انتهاء الفيديو">⏭️ تلقائي</button>
+        <button class="ctl-pill on" id="btn-loop" title="تغيير وضع التكرار وتشغيل القائمة">🔁 كل القائمة</button>
         <button class="ctl-pill" id="btn-theme" title="الوضع الليلي / النهاري">🌙</button>
         <a class="ctl-pill" id="link-mushaf" href="https://quran.a4o.uk/" title="العودة لصفحة المصحف والخرائط">📖 المصحف</a>
       </div>
@@ -323,6 +323,11 @@
           <span class="now-txt" id="now-txt">...</span>
         </div>
         <div class="now-controls">
+          <div id="mode-switch" style="display:inline-flex; gap:5px; align-items:center;" role="group" aria-label="وضع الصوت">
+            <button class="kind-btn active" data-mode="both" title="تلاوة المقرئ + الشرح بالدارجة">🎧🎙️ الكل</button>
+            <button class="kind-btn" data-mode="qari" title="تلاوة المقرئ فقط بدون شرح">🎧 المقرئ فقط</button>
+            <button class="kind-btn" data-mode="darija" title="الشرح بالدارجة فقط بدون تلاوة">🎙️ الشرح فقط</button>
+          </div>
           <div id="kind-switch" style="display:none; gap:5px; align-items:center;"></div>
           <button class="ctl-pill" id="btn-prev" title="الثمن السابق (→)">⏮ السابق</button>
           <button class="ctl-pill" id="btn-next" title="الثمن التالي (←)">⏭ التالي</button>
@@ -344,12 +349,25 @@
       hizb: 52,
       thomon: 1,
       kind: "youtube", // "youtube" | "story"
-      autoNext: true,
+      audioMode: "both", // "both" | "qari" | "darija"
+      loopMode: "all",   // "all" | "hizb" | "thomon" | "none"
       night: false,
     };
 
+    const LOOP_META = {
+      all:    { label: "🔁 كل القائمة", title: "تشغيل وتكرار كل القائمة (الأحزاب ٥٢–٥٤)", on: true },
+      hizb:   { label: "🔂 تكرار الحزب", title: "تشغيل وتكرار أثمان الحزب الحالي فقط", on: true },
+      thomon: { label: "🔁 تكرار الثمن", title: "إعادة نفس الثمن باستمرار حسب وضع الصوت", on: true },
+      none:   { label: "⏹️ ثمن واحد", title: "التوقف بعد انتهاء الثمن الحالي", on: false },
+    };
+    const LOOP_ORDER = ["all", "hizb", "thomon", "none"];
+
     const $ = (id) => document.getElementById(id);
     const playerEl = $("player");
+    let seekLockUntil = 0;
+    let lastFinishAt = 0;
+    let silencedForSeek = false;
+    let priorUserMuted = false;
 
     function savePrefs() {
       try {
@@ -357,7 +375,8 @@
           hizb: st.hizb,
           thomon: st.thomon,
           kind: st.kind,
-          autoNext: st.autoNext,
+          audioMode: st.audioMode,
+          loopMode: st.loopMode,
           night: st.night,
         }));
       } catch {}
@@ -370,7 +389,9 @@
           if (Number(raw.hizb)) st.hizb = Number(raw.hizb);
           if (Number(raw.thomon)) st.thomon = Number(raw.thomon);
           if (raw.kind === "story" || raw.kind === "youtube") st.kind = raw.kind;
-          if (typeof raw.autoNext === "boolean") st.autoNext = raw.autoNext;
+          if (["both", "qari", "darija"].includes(raw.audioMode)) st.audioMode = raw.audioMode;
+          if (LOOP_ORDER.includes(raw.loopMode)) st.loopMode = raw.loopMode;
+          else if (raw.autoNext === false) st.loopMode = "none";
           if (typeof raw.night === "boolean") st.night = raw.night;
         }
       } catch {}
@@ -378,12 +399,27 @@
       if (Number(qs.get("hizb"))) st.hizb = Number(qs.get("hizb"));
       if (Number(qs.get("thomon"))) st.thomon = Number(qs.get("thomon"));
       if (qs.get("kind") === "story" || qs.get("kind") === "youtube") st.kind = qs.get("kind");
+      if (["both", "qari", "darija"].includes(qs.get("mode"))) st.audioMode = qs.get("mode");
+      if (LOOP_ORDER.includes(qs.get("loop"))) st.loopMode = qs.get("loop");
     }
 
     function applyTheme() {
       document.body.classList.toggle("night", !!st.night);
       $("btn-theme").textContent = st.night ? "☀️" : "🌙";
-      $("btn-auto").classList.toggle("on", !!st.autoNext);
+      const meta = LOOP_META[st.loopMode] || LOOP_META.all;
+      const lb = $("btn-loop");
+      lb.textContent = meta.label;
+      lb.title = meta.title;
+      lb.classList.toggle("on", meta.on);
+    }
+
+    function renderModeSwitch() {
+      const ms = $("mode-switch");
+      const show = st.kind === "youtube";
+      ms.style.display = show ? "inline-flex" : "none";
+      ms.querySelectorAll(".kind-btn").forEach((b) => {
+        b.classList.toggle("active", b.dataset.mode === st.audioMode);
+      });
     }
 
     function getActiveHizbObj() {
@@ -451,7 +487,20 @@
       }
 
       const src = st.kind === "story" && th.story_url ? th.story_url : th.youtube_url;
+      renderModeSwitch();
       if (playerEl.dataset.curSrc !== src) {
+        lastFinishAt = 0;
+        seekLockUntil = 0;
+        if (st.kind === "youtube" && st.audioMode === "darija" && (th.darija_segments || []).length) {
+          if (!silencedForSeek) {
+            priorUserMuted = playerEl.muted;
+            silencedForSeek = true;
+            playerEl.muted = true;
+          }
+        } else if (silencedForSeek) {
+          silencedForSeek = false;
+          playerEl.muted = priorUserMuted;
+        }
         playerEl.dataset.curSrc = src;
         playerEl.src = src;
         playerEl.play().catch(() => {});
@@ -460,11 +509,19 @@
       dl.href = src;
       dl.download = st.kind === "story" ? `h${st.hizb}_t${st.thomon}_story.mp4` : `h${st.hizb}_t${st.thomon}.mp4`;
 
+      syncUrlAndPrefs();
+    }
+
+    function syncUrlAndPrefs() {
       const url = new URL(location.href);
       url.searchParams.set("hizb", st.hizb);
       url.searchParams.set("thomon", st.thomon);
       if (st.kind === "story") url.searchParams.set("kind", "story");
       else url.searchParams.delete("kind");
+      if (st.audioMode !== "both") url.searchParams.set("mode", st.audioMode);
+      else url.searchParams.delete("mode");
+      if (st.loopMode !== "all") url.searchParams.set("loop", st.loopMode);
+      else url.searchParams.delete("loop");
       history.replaceState(null, "", url.toString());
       savePrefs();
     }
@@ -475,6 +532,114 @@
       if (curIdx < 0) return;
       const nxt = flat[(curIdx + delta + flat.length) % flat.length];
       selectVideo(Number(nxt.hizb), Number(nxt.thomon), "youtube");
+    }
+
+    function firstTimeForMode(th) {
+      if (st.kind === "youtube" && st.audioMode === "darija") {
+        const segs = Array.isArray(th?.darija_segments) ? th.darija_segments : [];
+        if (segs.length) return Number(segs[0][0]) + 0.04;
+      }
+      return 0;
+    }
+
+    function finishActiveItem() {
+      const now = Date.now();
+      if (now - lastFinishAt < 800) return;
+      lastFinishAt = now;
+      const th = getActiveThomonObj();
+
+      if (st.loopMode === "thomon") {
+        seekLockUntil = now + 350;
+        playerEl.currentTime = firstTimeForMode(th);
+        playerEl.play().catch(() => {});
+        return;
+      }
+      if (st.loopMode === "hizb") {
+        const hObj = getActiveHizbObj();
+        const arr = (hObj && hObj.thomons) || [];
+        if (arr.length) {
+          const i = arr.findIndex((t) => Number(t.thomon) === st.thomon);
+          const nxt = arr[(Math.max(0, i) + 1) % arr.length];
+          selectVideo(st.hizb, Number(nxt.thomon), "youtube");
+          return;
+        }
+      }
+      if (st.loopMode === "all") {
+        stepThomon(1);
+        return;
+      }
+      playerEl.pause();
+      seekLockUntil = now + 350;
+      playerEl.currentTime = firstTimeForMode(th);
+    }
+
+    function enforceAudioMode() {
+      if (st.kind !== "youtube") return;
+      const th = getActiveThomonObj();
+      if (!th || playerEl.readyState < 1 || playerEl.seeking) return;
+      const t = Number(playerEl.currentTime || 0);
+
+      if (st.audioMode === "qari") {
+        const p1 = Number(th.part1_dur || 0);
+        if (p1 > 1 && t >= p1 - 0.15) {
+          finishActiveItem();
+        }
+        return;
+      }
+
+      if (st.audioMode === "darija") {
+        const segs = Array.isArray(th.darija_segments) ? th.darija_segments : [];
+        if (!segs.length) return;
+        const lastEnd = Number(segs[segs.length - 1][1]);
+        if (t >= lastEnd - 0.15) {
+          finishActiveItem();
+          return;
+        }
+        const seg = segs.find(([, de]) => t < Number(de) - 0.12);
+        if (!seg) {
+          finishActiveItem();
+          return;
+        }
+        const ds = Number(seg[0]);
+        if (t < ds - 0.18) {
+          const now = Date.now();
+          if (now >= seekLockUntil) {
+            seekLockUntil = now + 250;
+            playerEl.currentTime = ds + 0.04;
+          }
+          return;
+        }
+        if (silencedForSeek) {
+          silencedForSeek = false;
+          playerEl.muted = priorUserMuted;
+        }
+      }
+    }
+
+    function setAudioMode(mode) {
+      if (!["both", "qari", "darija"].includes(mode)) return;
+      st.audioMode = mode;
+      if (mode !== "both" && st.kind !== "youtube") {
+        selectVideo(st.hizb, st.thomon, "youtube");
+      } else {
+        renderModeSwitch();
+        syncUrlAndPrefs();
+      }
+      const th = getActiveThomonObj();
+      if (th && playerEl.readyState >= 1) {
+        const t = Number(playerEl.currentTime || 0);
+        if (mode === "qari" && th.part1_dur > 1 && t >= th.part1_dur - 0.5) {
+          seekLockUntil = Date.now() + 250;
+          playerEl.currentTime = 0;
+        } else {
+          enforceAudioMode();
+        }
+      }
+      if (silencedForSeek && mode !== "darija") {
+        silencedForSeek = false;
+        playerEl.muted = priorUserMuted;
+      }
+      playerEl.play().catch(() => {});
     }
 
     async function boot() {
@@ -495,14 +660,23 @@
       }
     }
 
-    $("btn-auto").onclick = () => { st.autoNext = !st.autoNext; applyTheme(); savePrefs(); };
+    $("mode-switch").querySelectorAll(".kind-btn").forEach((b) => {
+      b.onclick = () => setAudioMode(b.dataset.mode);
+    });
+    $("btn-loop").onclick = () => {
+      const idx = LOOP_ORDER.indexOf(st.loopMode);
+      st.loopMode = LOOP_ORDER[(idx + 1) % LOOP_ORDER.length];
+      applyTheme();
+      syncUrlAndPrefs();
+    };
     $("btn-theme").onclick = () => { st.night = !st.night; applyTheme(); savePrefs(); };
     $("btn-prev").onclick = () => stepThomon(-1);
     $("btn-next").onclick = () => stepThomon(1);
 
-    playerEl.addEventListener("ended", () => {
-      if (st.autoNext) stepThomon(1);
-    });
+    playerEl.addEventListener("loadedmetadata", enforceAudioMode);
+    playerEl.addEventListener("timeupdate", enforceAudioMode);
+    playerEl.addEventListener("seeked", enforceAudioMode);
+    playerEl.addEventListener("ended", finishActiveItem);
 
     window.addEventListener("keydown", (e) => {
       if (["INPUT", "TEXTAREA", "SELECT"].includes((e.target && e.target.tagName) || "")) return;
