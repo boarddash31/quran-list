@@ -413,9 +413,27 @@
       lb.classList.toggle("on", meta.on);
     }
 
+    function activePart1Dur(th) {
+      if (!th) return 0;
+      return st.kind === "story" ? Number(th.story_part1_dur || 0) : Number(th.part1_dur || 0);
+    }
+
+    function activeDarijaSegs(th) {
+      if (!th) return [];
+      return st.kind === "story"
+        ? (Array.isArray(th.story_darija_segments) ? th.story_darija_segments : [])
+        : (Array.isArray(th.darija_segments) ? th.darija_segments : []);
+    }
+
+    function supportsAudioModes(th) {
+      if (!th) return false;
+      if (st.kind !== "story") return true;
+      return activePart1Dur(th) > 0 || activeDarijaSegs(th).length > 0;
+    }
+
     function renderModeSwitch() {
       const ms = $("mode-switch");
-      const show = st.kind === "youtube";
+      const show = supportsAudioModes(getActiveThomonObj());
       ms.style.display = show ? "inline-flex" : "none";
       ms.querySelectorAll(".kind-btn").forEach((b) => {
         b.classList.toggle("active", b.dataset.mode === st.audioMode);
@@ -491,7 +509,7 @@
       if (playerEl.dataset.curSrc !== src) {
         lastFinishAt = 0;
         seekLockUntil = 0;
-        if (st.kind === "youtube" && st.audioMode === "darija" && (th.darija_segments || []).length) {
+        if (supportsAudioModes(th) && st.audioMode === "darija" && activeDarijaSegs(th).length) {
           if (!silencedForSeek) {
             priorUserMuted = playerEl.muted;
             silencedForSeek = true;
@@ -531,12 +549,12 @@
       const curIdx = flat.findIndex((t) => Number(t.hizb) === st.hizb && Number(t.thomon) === st.thomon);
       if (curIdx < 0) return;
       const nxt = flat[(curIdx + delta + flat.length) % flat.length];
-      selectVideo(Number(nxt.hizb), Number(nxt.thomon), "youtube");
+      selectVideo(Number(nxt.hizb), Number(nxt.thomon), st.kind);
     }
 
     function firstTimeForMode(th) {
-      if (st.kind === "youtube" && st.audioMode === "darija") {
-        const segs = Array.isArray(th?.darija_segments) ? th.darija_segments : [];
+      if (supportsAudioModes(th) && st.audioMode === "darija") {
+        const segs = activeDarijaSegs(th);
         if (segs.length) return Number(segs[0][0]) + 0.04;
       }
       return 0;
@@ -560,7 +578,7 @@
         if (arr.length) {
           const i = arr.findIndex((t) => Number(t.thomon) === st.thomon);
           const nxt = arr[(Math.max(0, i) + 1) % arr.length];
-          selectVideo(st.hizb, Number(nxt.thomon), "youtube");
+          selectVideo(st.hizb, Number(nxt.thomon), st.kind);
           return;
         }
       }
@@ -574,13 +592,12 @@
     }
 
     function enforceAudioMode() {
-      if (st.kind !== "youtube") return;
       const th = getActiveThomonObj();
-      if (!th || playerEl.readyState < 1 || playerEl.seeking) return;
+      if (!th || !supportsAudioModes(th) || playerEl.readyState < 1 || playerEl.seeking) return;
       const t = Number(playerEl.currentTime || 0);
 
       if (st.audioMode === "qari") {
-        const p1 = Number(th.part1_dur || 0);
+        const p1 = activePart1Dur(th);
         if (p1 > 1 && t >= p1 - 0.15) {
           finishActiveItem();
         }
@@ -588,7 +605,7 @@
       }
 
       if (st.audioMode === "darija") {
-        const segs = Array.isArray(th.darija_segments) ? th.darija_segments : [];
+        const segs = activeDarijaSegs(th);
         if (!segs.length) return;
         const lastEnd = Number(segs[segs.length - 1][1]);
         if (t >= lastEnd - 0.15) {
@@ -619,16 +636,18 @@
     function setAudioMode(mode) {
       if (!["both", "qari", "darija"].includes(mode)) return;
       st.audioMode = mode;
-      if (mode !== "both" && st.kind !== "youtube") {
+      const th = getActiveThomonObj();
+      if (mode !== "both" && !supportsAudioModes(th)) {
         selectVideo(st.hizb, st.thomon, "youtube");
       } else {
         renderModeSwitch();
         syncUrlAndPrefs();
       }
-      const th = getActiveThomonObj();
-      if (th && playerEl.readyState >= 1) {
+      const curTh = getActiveThomonObj();
+      const curP1 = activePart1Dur(curTh);
+      if (curTh && playerEl.readyState >= 1) {
         const t = Number(playerEl.currentTime || 0);
-        if (mode === "qari" && th.part1_dur > 1 && t >= th.part1_dur - 0.5) {
+        if (mode === "qari" && curP1 > 1 && t >= curP1 - 0.5) {
           seekLockUntil = Date.now() + 250;
           playerEl.currentTime = 0;
         } else {
