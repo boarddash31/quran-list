@@ -1,0 +1,525 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>قائمة فيديوهات الحفظ • الأحزاب ٥٢–٥٤</title>
+  <style>
+    :root {
+      --bg: #f4eee2;
+      --surface: #ffffff;
+      --surface-2: #faf6ed;
+      --border: #ddd2bc;
+      --text: #16221c;
+      --muted: #5b6961;
+      --accent: #0f6b4e;
+      --accent-2: #0a4d37;
+      --gold: #d97706;
+      --veo: #7c3aed;
+      --shadow: 0 10px 30px rgba(20, 28, 22, 0.09);
+    }
+    body.night {
+      --bg: #0c1210;
+      --surface: #141e1b;
+      --surface-2: #192622;
+      --border: #253831;
+      --text: #eef5f0;
+      --muted: #93a89d;
+      --accent: #10b981;
+      --accent-2: #059669;
+      --gold: #f59e0b;
+      --veo: #a78bfa;
+      --shadow: 0 12px 34px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Tajawal", "Segoe UI", Tahoma, Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* Top selector bar (Hizbs + Thomons ONLY) */
+    .top-bar {
+      background: var(--surface);
+      border-bottom: 1.5px solid var(--border);
+      padding: 10px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      flex: 0 0 auto;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+      z-index: 10;
+    }
+    .row-hizbs {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      max-width: 1320px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 16px;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+    .hizb-tabs {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+    .hizb-btn {
+      appearance: none;
+      border: 1.5px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .hizb-btn:hover { border-color: var(--accent); }
+    .hizb-btn.active {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      border-color: transparent;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(15, 107, 78, 0.25);
+    }
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .ctl-pill {
+      appearance: none;
+      border: 1.5px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.14s ease;
+      white-space: nowrap;
+    }
+    .ctl-pill:hover { border-color: var(--accent); }
+    .ctl-pill.on {
+      background: color-mix(in srgb, var(--accent) 14%, var(--surface));
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Row 2: 8 crisp Thomon selector pills */
+    .thomons-strip {
+      max-width: 1320px;
+      width: 100%;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(8, minmax(0, 1fr));
+      gap: 7px;
+    }
+    .th-btn {
+      appearance: none;
+      border: 1.5px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 6px 8px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      font-family: inherit;
+      transition: all 0.14s ease;
+      min-width: 0;
+      position: relative;
+    }
+    .th-btn:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .th-btn.active {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      border-color: transparent;
+      color: #fff;
+      box-shadow: 0 5px 14px rgba(15, 107, 78, 0.28);
+    }
+    .th-num {
+      font-size: 13.5px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .th-sub {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 100%;
+    }
+    .th-btn.active .th-sub { color: rgba(255,255,255,0.88); }
+    .veo-dot {
+      font-size: 9.5px;
+      font-weight: 800;
+      padding: 1px 5px;
+      border-radius: 999px;
+      background: var(--veo);
+      color: #fff;
+    }
+    .th-btn.active .veo-dot { background: rgba(255,255,255,0.22); }
+
+    /* Center Theater Stage */
+    .stage {
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 16px 16px;
+      min-height: 0;
+    }
+    .player-shell {
+      width: 100%;
+      max-width: min(1160px, calc((100vh - 188px) * 16 / 9));
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .now-bar {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 7px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+    }
+    .now-title {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+    .now-badge {
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 12.5px;
+      font-weight: 800;
+      flex: 0 0 auto;
+    }
+    .now-txt {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .now-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .kind-btn {
+      appearance: none;
+      border: 1.5px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .kind-btn.active {
+      background: var(--accent);
+      border-color: transparent;
+      color: #fff;
+    }
+    .kind-btn.veo.active {
+      background: var(--veo);
+    }
+
+    .video-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #070b0a;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid var(--border);
+      box-shadow: var(--shadow);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .video-frame video {
+      width: 100%;
+      height: 100%;
+      display: block;
+      outline: none;
+      background: #000;
+    }
+
+    @media (max-width: 900px) {
+      .thomons-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .player-shell { max-width: 100%; }
+    }
+    @media (max-width: 520px) {
+      .thomons-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; }
+      .th-btn { padding: 5px 4px; }
+      .th-sub { font-size: 9.5px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top-bar">
+    <div class="row-hizbs">
+      <div class="brand">🎬 قائمة الفيديو</div>
+      <div class="hizb-tabs" id="hizb-tabs"></div>
+      <div class="top-actions">
+        <button class="ctl-pill on" id="btn-auto" title="تشغيل الثمن التالي تلقائياً بعد انتهاء الفيديو">⏭️ تلقائي</button>
+        <button class="ctl-pill" id="btn-theme" title="الوضع الليلي / النهاري">🌙</button>
+        <a class="ctl-pill" id="link-mushaf" href="https://quran.a4o.uk/" title="العودة لصفحة المصحف والخرائط">📖 المصحف</a>
+      </div>
+    </div>
+    <nav class="thomons-strip" id="thomons-strip" aria-label="أثمان الحزب"></nav>
+  </header>
+
+  <main class="stage">
+    <div class="player-shell">
+      <div class="now-bar">
+        <div class="now-title">
+          <span class="now-badge" id="now-badge">ح٥٢ • ث١</span>
+          <span class="now-txt" id="now-txt">...</span>
+        </div>
+        <div class="now-controls">
+          <div id="kind-switch" style="display:none; gap:5px; align-items:center;"></div>
+          <button class="ctl-pill" id="btn-prev" title="الثمن السابق (→)">⏮ السابق</button>
+          <button class="ctl-pill" id="btn-next" title="الثمن التالي (←)">⏭ التالي</button>
+          <a class="ctl-pill" id="btn-dl" href="#" download title="تحميل الفيديو">⬇️ MP4</a>
+        </div>
+      </div>
+      <div class="video-frame">
+        <video id="player" controls autoplay playsinline preload="metadata"></video>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const toAr = (n) => String(n).replace(/\d/g, (d) => "٠١٢٣٤٥٦٧٨٩"[d]);
+    const STORE_KEY = "quran_video_playlist_v1";
+
+    const st = {
+      hizbs: [],
+      hizb: 52,
+      thomon: 1,
+      kind: "youtube", // "youtube" | "story"
+      autoNext: true,
+      night: false,
+    };
+
+    const $ = (id) => document.getElementById(id);
+    const playerEl = $("player");
+
+    function savePrefs() {
+      try {
+        localStorage.setItem(STORE_KEY, JSON.stringify({
+          hizb: st.hizb,
+          thomon: st.thomon,
+          kind: st.kind,
+          autoNext: st.autoNext,
+          night: st.night,
+        }));
+      } catch {}
+    }
+
+    function loadPrefs() {
+      try {
+        const raw = JSON.parse(localStorage.getItem(STORE_KEY) || "{}");
+        if (raw && typeof raw === "object") {
+          if (Number(raw.hizb)) st.hizb = Number(raw.hizb);
+          if (Number(raw.thomon)) st.thomon = Number(raw.thomon);
+          if (raw.kind === "story" || raw.kind === "youtube") st.kind = raw.kind;
+          if (typeof raw.autoNext === "boolean") st.autoNext = raw.autoNext;
+          if (typeof raw.night === "boolean") st.night = raw.night;
+        }
+      } catch {}
+      const qs = new URLSearchParams(location.search);
+      if (Number(qs.get("hizb"))) st.hizb = Number(qs.get("hizb"));
+      if (Number(qs.get("thomon"))) st.thomon = Number(qs.get("thomon"));
+      if (qs.get("kind") === "story" || qs.get("kind") === "youtube") st.kind = qs.get("kind");
+    }
+
+    function applyTheme() {
+      document.body.classList.toggle("night", !!st.night);
+      $("btn-theme").textContent = st.night ? "☀️" : "🌙";
+      $("btn-auto").classList.toggle("on", !!st.autoNext);
+    }
+
+    function getActiveHizbObj() {
+      return st.hizbs.find((h) => Number(h.hizb) === st.hizb) || st.hizbs[0] || null;
+    }
+
+    function getActiveThomonObj() {
+      const hObj = getActiveHizbObj();
+      if (!hObj) return null;
+      return (hObj.thomons || []).find((t) => Number(t.thomon) === st.thomon) || hObj.thomons[0] || null;
+    }
+
+    function renderSelectors() {
+      const hWrap = $("hizb-tabs");
+      hWrap.innerHTML = st.hizbs.map((h) =>
+        `<button class="hizb-btn ${Number(h.hizb) === st.hizb ? "active" : ""}" data-h="${h.hizb}">${h.label}</button>`
+      ).join("");
+      hWrap.querySelectorAll(".hizb-btn").forEach((btn) => {
+        btn.onclick = () => selectVideo(Number(btn.dataset.h), 1, "youtube");
+      });
+
+      const hObj = getActiveHizbObj();
+      const tWrap = $("thomons-strip");
+      tWrap.innerHTML = (hObj ? hObj.thomons : []).map((t) => {
+        const isAct = Number(t.thomon) === st.thomon;
+        const veoBadge = t.story_url ? `<span class="veo-dot">Veo</span>` : "";
+        return `
+          <button class="th-btn ${isAct ? "active" : ""}" data-t="${t.thomon}" title="${t.title}">
+            <span class="th-num">الثمن ${toAr(t.thomon)} ${veoBadge}</span>
+            <span class="th-sub">${t.sura_range || ""}</span>
+          </button>`;
+      }).join("");
+      tWrap.querySelectorAll(".th-btn").forEach((btn) => {
+        btn.onclick = () => selectVideo(st.hizb, Number(btn.dataset.t), st.kind);
+      });
+    }
+
+    function selectVideo(hizbNo, thomonNo, prefKind = "youtube") {
+      st.hizb = hizbNo;
+      st.thomon = thomonNo;
+      const th = getActiveThomonObj();
+      if (!th) return;
+      st.hizb = Number(th.hizb);
+      st.thomon = Number(th.thomon);
+      st.kind = (prefKind === "story" && th.story_url) ? "story" : "youtube";
+
+      renderSelectors();
+
+      $("now-badge").textContent = `الحزب ${toAr(st.hizb)} • الثمن ${toAr(st.thomon)}`;
+      const hasRange = /[٠-٩\d]/.test(th.title || "");
+      $("now-txt").textContent = hasRange || !th.sura_range ? th.title : `${th.title} (${th.sura_range})`;
+
+      const ks = $("kind-switch");
+      if (th.story_url) {
+        ks.style.display = "inline-flex";
+        ks.innerHTML = `
+          <button class="kind-btn ${st.kind === "youtube" ? "active" : ""}" data-k="youtube">📺 الخُطاطة والشرح HD</button>
+          <button class="kind-btn veo ${st.kind === "story" ? "active" : ""}" data-k="story">✨ قصة Veo 3.1</button>`;
+        ks.querySelectorAll(".kind-btn").forEach((b) => {
+          b.onclick = () => selectVideo(st.hizb, st.thomon, b.dataset.k);
+        });
+      } else {
+        ks.style.display = "none";
+        ks.innerHTML = "";
+      }
+
+      const src = st.kind === "story" && th.story_url ? th.story_url : th.youtube_url;
+      if (playerEl.dataset.curSrc !== src) {
+        playerEl.dataset.curSrc = src;
+        playerEl.src = src;
+        playerEl.play().catch(() => {});
+      }
+      const dl = $("btn-dl");
+      dl.href = src;
+      dl.download = st.kind === "story" ? `h${st.hizb}_t${st.thomon}_story.mp4` : `h${st.hizb}_t${st.thomon}.mp4`;
+
+      const url = new URL(location.href);
+      url.searchParams.set("hizb", st.hizb);
+      url.searchParams.set("thomon", st.thomon);
+      if (st.kind === "story") url.searchParams.set("kind", "story");
+      else url.searchParams.delete("kind");
+      history.replaceState(null, "", url.toString());
+      savePrefs();
+    }
+
+    function stepThomon(delta) {
+      const flat = st.hizbs.flatMap((h) => h.thomons);
+      const curIdx = flat.findIndex((t) => Number(t.hizb) === st.hizb && Number(t.thomon) === st.thomon);
+      if (curIdx < 0) return;
+      const nxt = flat[(curIdx + delta + flat.length) % flat.length];
+      selectVideo(Number(nxt.hizb), Number(nxt.thomon), "youtube");
+    }
+
+    async function boot() {
+      loadPrefs();
+      applyTheme();
+      const lm = $("link-mushaf");
+      if (location.hostname === "127.0.0.1" || location.hostname === "localhost" || location.hostname === "quran.a4o.uk") {
+        lm.href = "/";
+      } else {
+        lm.href = "https://quran.a4o.uk/";
+      }
+
+      const res = await fetch("/api/playlist", { cache: "no-store" });
+      const data = await res.json();
+      st.hizbs = data.hizbs || [];
+      if (st.hizbs.length) {
+        selectVideo(st.hizb, st.thomon, st.kind);
+      }
+    }
+
+    $("btn-auto").onclick = () => { st.autoNext = !st.autoNext; applyTheme(); savePrefs(); };
+    $("btn-theme").onclick = () => { st.night = !st.night; applyTheme(); savePrefs(); };
+    $("btn-prev").onclick = () => stepThomon(-1);
+    $("btn-next").onclick = () => stepThomon(1);
+
+    playerEl.addEventListener("ended", () => {
+      if (st.autoNext) stepThomon(1);
+    });
+
+    window.addEventListener("keydown", (e) => {
+      if (["INPUT", "TEXTAREA", "SELECT"].includes((e.target && e.target.tagName) || "")) return;
+      if (e.key === "ArrowLeft" || e.key.toLowerCase() === "n") {
+        e.preventDefault();
+        stepThomon(1);
+      } else if (e.key === "ArrowRight" || e.key.toLowerCase() === "p") {
+        e.preventDefault();
+        stepThomon(-1);
+      } else if (e.key === " ") {
+        e.preventDefault();
+        if (playerEl.paused) playerEl.play().catch(() => {});
+        else playerEl.pause();
+      }
+    });
+
+    boot();
+  </script>
+</body>
+</html>
