@@ -27,7 +27,7 @@ def favicon() -> Response:
 
 @app.get("/health")
 def health() -> JSONResponse:
-    return JSONResponse({"ok": True, "service": "quran-list", "hizbs": [52, 53, 54, 55]})
+    return JSONResponse({"ok": True, "service": "quran-list", "hizbs": [52, 53, 54, 55, 56]})
 
 
 @app.get("/api/playlist")
