@@ -307,6 +307,10 @@
       <div class="brand">🎬 قائمة الفيديو</div>
       <div class="hizb-tabs" id="hizb-tabs"></div>
       <div class="top-actions">
+        <select class="ctl-pill" id="sel-reciter" title="اختيار المقرئ">
+          <option value="alerawy">🎙️ العراوي (ورش)</option>
+          <option value="ayoub">🎙️ محمد أيوب (حفص)</option>
+        </select>
         <button class="ctl-pill on" id="btn-loop" title="تغيير وضع التكرار وتشغيل القائمة">🔁 كل القائمة</button>
         <button class="ctl-pill" id="btn-theme" title="الوضع الليلي / النهاري">🌙</button>
         <a class="ctl-pill" id="link-mushaf" href="https://quran.a4o.uk/" title="العودة لصفحة المصحف والخرائط">📖 المصحف</a>
@@ -348,6 +352,7 @@
       hizbs: [],
       hizb: 52,
       thomon: 1,
+      reciter: "alerawy", // "alerawy" | "ayoub"
       kind: "youtube", // "youtube" | "story"
       audioMode: "both", // "both" | "qari" | "darija"
       loopMode: "all",   // "all" | "hizb" | "thomon" | "none"
@@ -374,6 +379,7 @@
         localStorage.setItem(STORE_KEY, JSON.stringify({
           hizb: st.hizb,
           thomon: st.thomon,
+          reciter: st.reciter,
           kind: st.kind,
           audioMode: st.audioMode,
           loopMode: st.loopMode,
@@ -388,6 +394,7 @@
         if (raw && typeof raw === "object") {
           if (Number(raw.hizb)) st.hizb = Number(raw.hizb);
           if (Number(raw.thomon)) st.thomon = Number(raw.thomon);
+          if (["alerawy", "ayoub"].includes(raw.reciter)) st.reciter = raw.reciter;
           if (raw.kind === "story" || raw.kind === "youtube") st.kind = raw.kind;
           if (["both", "qari", "darija"].includes(raw.audioMode)) st.audioMode = raw.audioMode;
           if (LOOP_ORDER.includes(raw.loopMode)) st.loopMode = raw.loopMode;
@@ -398,6 +405,7 @@
       const qs = new URLSearchParams(location.search);
       if (Number(qs.get("hizb"))) st.hizb = Number(qs.get("hizb"));
       if (Number(qs.get("thomon"))) st.thomon = Number(qs.get("thomon"));
+      if (["alerawy", "ayoub"].includes(qs.get("reciter"))) st.reciter = qs.get("reciter");
       if (qs.get("kind") === "story" || qs.get("kind") === "youtube") st.kind = qs.get("kind");
       if (["both", "qari", "darija"].includes(qs.get("mode"))) st.audioMode = qs.get("mode");
       if (LOOP_ORDER.includes(qs.get("loop"))) st.loopMode = qs.get("loop");
@@ -406,6 +414,7 @@
     function applyTheme() {
       document.body.classList.toggle("night", !!st.night);
       $("btn-theme").textContent = st.night ? "☀️" : "🌙";
+      $("sel-reciter").value = st.reciter;
       const meta = LOOP_META[st.loopMode] || LOOP_META.all;
       const lb = $("btn-loop");
       lb.textContent = meta.label;
@@ -413,16 +422,36 @@
       lb.classList.toggle("on", meta.on);
     }
 
+    function activeVideoUrl(th) {
+      if (!th) return "";
+      if (st.kind === "story" && th.story_url) {
+        return (st.reciter === "ayoub" && th.story_ayoub_url) ? th.story_ayoub_url : th.story_url;
+      }
+      return (st.reciter === "ayoub" && th.youtube_ayoub_url) ? th.youtube_ayoub_url : (th.youtube_url || "");
+    }
+
     function activePart1Dur(th) {
       if (!th) return 0;
-      return st.kind === "story" ? Number(th.story_part1_dur || 0) : Number(th.part1_dur || 0);
+      if (st.kind === "story") {
+        if (st.reciter === "ayoub" && th.story_ayoub_url) return Number(th.story_ayoub_part1_dur || 0);
+        return Number(th.story_part1_dur || 0);
+      }
+      if (st.reciter === "ayoub" && th.youtube_ayoub_url) return Number(th.ayoub_part1_dur || 0);
+      return Number(th.part1_dur || 0);
     }
 
     function activeDarijaSegs(th) {
       if (!th) return [];
-      return st.kind === "story"
-        ? (Array.isArray(th.story_darija_segments) ? th.story_darija_segments : [])
-        : (Array.isArray(th.darija_segments) ? th.darija_segments : []);
+      if (st.kind === "story") {
+        if (st.reciter === "ayoub" && th.story_ayoub_url) {
+          return Array.isArray(th.story_ayoub_darija_segments) ? th.story_ayoub_darija_segments : [];
+        }
+        return Array.isArray(th.story_darija_segments) ? th.story_darija_segments : [];
+      }
+      if (st.reciter === "ayoub" && th.youtube_ayoub_url) {
+        return Array.isArray(th.ayoub_darija_segments) ? th.ayoub_darija_segments : [];
+      }
+      return Array.isArray(th.darija_segments) ? th.darija_segments : [];
     }
 
     function supportsAudioModes(th) {
@@ -504,7 +533,8 @@
         ks.innerHTML = "";
       }
 
-      const src = st.kind === "story" && th.story_url ? th.story_url : th.youtube_url;
+      const src = activeVideoUrl(th);
+      $("sel-reciter").value = st.reciter;
       renderModeSwitch();
       if (playerEl.dataset.curSrc !== src) {
         lastFinishAt = 0;
@@ -525,7 +555,8 @@
       }
       const dl = $("btn-dl");
       dl.href = src;
-      dl.download = st.kind === "story" ? `h${st.hizb}_t${st.thomon}_story.mp4` : `h${st.hizb}_t${st.thomon}.mp4`;
+      const recSfx = st.reciter === "ayoub" ? "_ayoub" : "";
+      dl.download = st.kind === "story" ? `h${st.hizb}_t${st.thomon}_story${recSfx}.mp4` : `h${st.hizb}_t${st.thomon}${recSfx}.mp4`;
 
       syncUrlAndPrefs();
     }
@@ -534,6 +565,8 @@
       const url = new URL(location.href);
       url.searchParams.set("hizb", st.hizb);
       url.searchParams.set("thomon", st.thomon);
+      if (st.reciter !== "alerawy") url.searchParams.set("reciter", st.reciter);
+      else url.searchParams.delete("reciter");
       if (st.kind === "story") url.searchParams.set("kind", "story");
       else url.searchParams.delete("kind");
       if (st.audioMode !== "both") url.searchParams.set("mode", st.audioMode);
@@ -679,6 +712,10 @@
       }
     }
 
+    $("sel-reciter").onchange = () => {
+      st.reciter = ["alerawy", "ayoub"].includes($("sel-reciter").value) ? $("sel-reciter").value : "alerawy";
+      selectVideo(st.hizb, st.thomon, st.kind);
+    };
     $("mode-switch").querySelectorAll(".kind-btn").forEach((b) => {
       b.onclick = () => setAudioMode(b.dataset.mode);
     });

@@ -60,10 +60,64 @@
           ],
           "youtube_file": "h52_t1.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h52_t1.mp4",
+          "ayoub_part1_dur": 215.2,
+          "ayoub_darija_segments": [
+            [
+              240.42,
+              257.25,
+              "48:18"
+            ],
+            [
+              267.39,
+              278.55,
+              "48:19"
+            ],
+            [
+              310.32,
+              322.24,
+              "48:20"
+            ],
+            [
+              335.72,
+              347.2,
+              "48:21"
+            ],
+            [
+              359.75,
+              370.35,
+              "48:22"
+            ],
+            [
+              382.16,
+              391.4,
+              "48:23"
+            ],
+            [
+              411.31,
+              423.64,
+              "48:24"
+            ],
+            [
+              473.68,
+              492.38,
+              "48:25"
+            ],
+            [
+              532.72,
+              545.28,
+              "48:26"
+            ]
+          ],
+          "youtube_ayoub_file": "h52_t1_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h52_t1_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         },
         {
           "hizb": 52,
@@ -96,10 +150,39 @@
           ],
           "youtube_file": "h52_t2.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h52_t2.mp4",
+          "ayoub_part1_dur": 140.13,
+          "ayoub_darija_segments": [
+            [
+              187.17,
+              197.81,
+              "48:27"
+            ],
+            [
+              213.09,
+              223.26,
+              "48:28"
+            ],
+            [
+              266.12,
+              281.31,
+              "48:29"
+            ],
+            [
+              316.75,
+              333.22,
+              "48:29"
+            ]
+          ],
+          "youtube_ayoub_file": "h52_t2_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h52_t2_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         },
         {
           "hizb": 52,
@@ -152,10 +235,59 @@
           ],
           "youtube_file": "h52_t3.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h52_t3.mp4",
+          "ayoub_part1_dur": 216.89,
+          "ayoub_darija_segments": [
+            [
+              239.14,
+              250.4,
+              "49:1"
+            ],
+            [
+              285.31,
+              296.73,
+              "49:2"
+            ],
+            [
+              321.93,
+              334.76,
+              "49:3"
+            ],
+            [
+              349.09,
+              362.04,
+              "49:4"
+            ],
+            [
+              376.69,
+              386.46,
+              "49:5"
+            ],
+            [
+              426.44,
+              435.68,
+              "49:6"
+            ],
+            [
+              484.42,
+              499.48,
+              "49:7"
+            ],
+            [
+              510.18,
+              519.3,
+              "49:8"
+            ]
+          ],
+          "youtube_ayoub_file": "h52_t3_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h52_t3_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         },
         {
           "hizb": 52,
@@ -193,10 +325,44 @@
           ],
           "youtube_file": "h52_t4.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h52_t4.mp4",
+          "ayoub_part1_dur": 225.7,
+          "ayoub_darija_segments": [
+            [
+              269.83,
+              283.77,
+              "49:9"
+            ],
+            [
+              299.24,
+              307.92,
+              "49:10"
+            ],
+            [
+              395.36,
+              407.2,
+              "49:11"
+            ],
+            [
+              452.33,
+              465.94,
+              "49:12"
+            ],
+            [
+              499.65,
+              512.51,
+              "49:13"
+            ]
+          ],
+          "youtube_ayoub_file": "h52_t4_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h52_t4_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         },
         {
           "hizb": 52,
@@ -274,10 +440,84 @@
           ],
           "youtube_file": "h52_t5.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h52_t5.mp4",
+          "ayoub_part1_dur": 230.08,
+          "ayoub_darija_segments": [
+            [
+              274.07,
+              289.79,
+              "49:14"
+            ],
+            [
+              315.91,
+              326.04,
+              "49:15"
+            ],
+            [
+              343.47,
+              353.51,
+              "49:16"
+            ],
+            [
+              375.89,
+              386.33,
+              "49:17"
+            ],
+            [
+              400.31,
+              409.04,
+              "49:18"
+            ],
+            [
+              418.71,
+              427.5,
+              "50:1"
+            ],
+            [
+              444.44,
+              452.06,
+              "50:2"
+            ],
+            [
+              461.7,
+              470.56,
+              "50:3"
+            ],
+            [
+              481.07,
+              492.35,
+              "50:4"
+            ],
+            [
+              505.21,
+              512.26,
+              "50:5"
+            ],
+            [
+              529.24,
+              540.07,
+              "50:6"
+            ],
+            [
+              555.03,
+              565.67,
+              "50:7"
+            ],
+            [
+              573.94,
+              583.59,
+              "50:8"
+            ]
+          ],
+          "youtube_ayoub_file": "h52_t5_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h52_t5_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         },
         {
           "hizb": 52,
@@ -380,10 +620,109 @@
           ],
           "youtube_file": "h52_t6.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h52_t6.mp4",
+          "ayoub_part1_dur": 185.8,
+          "ayoub_darija_segments": [
+            [
+              204.26,
+              214.02,
+              "50:9"
+            ],
+            [
+              222.22,
+              230.13,
+              "50:10"
+            ],
+            [
+              241.91,
+              252.06,
+              "50:11"
+            ],
+            [
+              260.77,
+              269.67,
+              "50:12"
+            ],
+            [
+              276.52,
+              283.16,
+              "50:13"
+            ],
+            [
+              294.47,
+              302.25,
+              "50:14"
+            ],
+            [
+              313.43,
+              323.07,
+              "50:15"
+            ],
+            [
+              336.77,
+              347.83,
+              "50:16"
+            ],
+            [
+              356.79,
+              366.75,
+              "50:17"
+            ],
+            [
+              375.45,
+              384.07,
+              "50:18"
+            ],
+            [
+              395.9,
+              404.09,
+              "50:19"
+            ],
+            [
+              413.08,
+              421.92,
+              "50:20"
+            ],
+            [
+              433.21,
+              440.66,
+              "50:21"
+            ],
+            [
+              455.2,
+              464.06,
+              "50:22"
+            ],
+            [
+              470.4,
+              478.61,
+              "50:23"
+            ],
+            [
+              486.11,
+              493.32,
+              "50:24"
+            ],
+            [
+              500.29,
+              507.38,
+              "50:25"
+            ],
+            [
+              517.57,
+              524.08,
+              "50:26"
+            ]
+          ],
+          "youtube_ayoub_file": "h52_t6_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h52_t6_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         },
         {
           "hizb": 52,
@@ -491,10 +830,114 @@
           ],
           "youtube_file": "h52_t7.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h52_t7.mp4",
+          "ayoub_part1_dur": 200.72,
+          "ayoub_darija_segments": [
+            [
+              213.92,
+              223.9,
+              "50:27"
+            ],
+            [
+              233.8,
+              242.17,
+              "50:28"
+            ],
+            [
+              252.2,
+              259.33,
+              "50:29"
+            ],
+            [
+              269.24,
+              276.59,
+              "50:30"
+            ],
+            [
+              284.62,
+              292.11,
+              "50:31"
+            ],
+            [
+              299.81,
+              308.05,
+              "50:32"
+            ],
+            [
+              317.88,
+              326.45,
+              "50:33"
+            ],
+            [
+              334.66,
+              341.85,
+              "50:34"
+            ],
+            [
+              351.3,
+              359.02,
+              "50:35"
+            ],
+            [
+              375.55,
+              386.92,
+              "50:36"
+            ],
+            [
+              398.52,
+              406.28,
+              "50:37"
+            ],
+            [
+              419.85,
+              427.49,
+              "50:38"
+            ],
+            [
+              438.99,
+              447.36,
+              "50:39"
+            ],
+            [
+              454.41,
+              461.06,
+              "50:40"
+            ],
+            [
+              469.82,
+              477.09,
+              "50:41"
+            ],
+            [
+              486.43,
+              494.45,
+              "50:42"
+            ],
+            [
+              501.73,
+              508.3,
+              "50:43"
+            ],
+            [
+              519.27,
+              526.81,
+              "50:44"
+            ],
+            [
+              544.34,
+              555.68,
+              "50:45"
+            ]
+          ],
+          "youtube_ayoub_file": "h52_t7_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h52_t7_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         },
         {
           "hizb": 52,
@@ -657,10 +1100,169 @@
           ],
           "youtube_file": "h52_t8.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h52_t8.mp4",
+          "ayoub_part1_dur": 232.68,
+          "ayoub_darija_segments": [
+            [
+              236.53,
+              244.71,
+              "51:1"
+            ],
+            [
+              247.83,
+              254.46,
+              "51:2"
+            ],
+            [
+              257.76,
+              264.37,
+              "51:3"
+            ],
+            [
+              268.0,
+              274.97,
+              "51:4"
+            ],
+            [
+              279.86,
+              286.15,
+              "51:5"
+            ],
+            [
+              290.23,
+              295.74,
+              "51:6"
+            ],
+            [
+              300.09,
+              306.41,
+              "51:7"
+            ],
+            [
+              311.53,
+              318.56,
+              "51:8"
+            ],
+            [
+              321.31,
+              327.41,
+              "51:9"
+            ],
+            [
+              331.86,
+              338.09,
+              "51:10"
+            ],
+            [
+              344.66,
+              351.06,
+              "51:11"
+            ],
+            [
+              356.2,
+              361.38,
+              "51:12"
+            ],
+            [
+              367.81,
+              373.68,
+              "51:13"
+            ],
+            [
+              384.06,
+              391.82,
+              "51:14"
+            ],
+            [
+              400.21,
+              406.75,
+              "51:15"
+            ],
+            [
+              419.48,
+              427.71,
+              "51:16"
+            ],
+            [
+              435.19,
+              442.52,
+              "51:17"
+            ],
+            [
+              448.41,
+              454.52,
+              "51:18"
+            ],
+            [
+              464.67,
+              471.96,
+              "51:19"
+            ],
+            [
+              478.09,
+              485.21,
+              "51:20"
+            ],
+            [
+              494.98,
+              501.28,
+              "51:21"
+            ],
+            [
+              508.89,
+              516.2,
+              "51:22"
+            ],
+            [
+              533.5,
+              541.66,
+              "51:23"
+            ],
+            [
+              548.93,
+              555.98,
+              "51:24"
+            ],
+            [
+              569.36,
+              576.26,
+              "51:25"
+            ],
+            [
+              586.59,
+              593.6,
+              "51:26"
+            ],
+            [
+              602.16,
+              607.34,
+              "51:27"
+            ],
+            [
+              617.9,
+              627.03,
+              "51:28"
+            ],
+            [
+              639.28,
+              648.19,
+              "51:29"
+            ],
+            [
+              658.0,
+              666.44,
+              "51:30"
+            ]
+          ],
+          "youtube_ayoub_file": "h52_t8_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h52_t8_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         }
       ]
     },
@@ -804,6 +1406,136 @@
           ],
           "youtube_file": "h53_t1.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h53_t1.mp4",
+          "ayoub_part1_dur": 241.86,
+          "ayoub_darija_segments": [
+            [
+              249.0,
+              257.83,
+              "51:31"
+            ],
+            [
+              270.47,
+              277.17,
+              "51:32"
+            ],
+            [
+              285.69,
+              290.78,
+              "51:33"
+            ],
+            [
+              297.44,
+              305.76,
+              "51:34"
+            ],
+            [
+              313.03,
+              319.11,
+              "51:35"
+            ],
+            [
+              327.81,
+              334.31,
+              "51:36"
+            ],
+            [
+              345.37,
+              352.62,
+              "51:37"
+            ],
+            [
+              363.65,
+              372.29,
+              "51:38"
+            ],
+            [
+              380.0,
+              386.99,
+              "51:39"
+            ],
+            [
+              396.88,
+              405.43,
+              "51:40"
+            ],
+            [
+              414.43,
+              421.32,
+              "51:41"
+            ],
+            [
+              431.04,
+              440.92,
+              "51:42"
+            ],
+            [
+              449.01,
+              456.8,
+              "51:43"
+            ],
+            [
+              467.59,
+              476.02,
+              "51:44"
+            ],
+            [
+              485.94,
+              493.8,
+              "51:45"
+            ],
+            [
+              505.25,
+              513.01,
+              "51:46"
+            ],
+            [
+              523.78,
+              531.51,
+              "51:47"
+            ],
+            [
+              538.67,
+              547.04,
+              "51:48"
+            ],
+            [
+              556.5,
+              565.18,
+              "51:49"
+            ],
+            [
+              576.33,
+              585.73,
+              "51:50"
+            ],
+            [
+              598.4,
+              607.67,
+              "51:51"
+            ],
+            [
+              622.02,
+              628.78,
+              "51:52"
+            ],
+            [
+              637.6,
+              645.92,
+              "51:53"
+            ],
+            [
+              654.09,
+              663.47,
+              "51:54"
+            ],
+            [
+              672.6,
+              681.07,
+              "51:55"
+            ]
+          ],
+          "youtube_ayoub_file": "h53_t1_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h53_t1_ayoub.mp4",
           "story_file": "h53_t1_story.mp4",
           "story_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h53_t1_story.mp4",
           "story_part1_dur": 241.5,
@@ -931,6 +1663,136 @@
             [
               652.7,
               661.17,
+              "51:55"
+            ]
+          ],
+          "story_ayoub_file": "h53_t1_story_ayoub.mp4",
+          "story_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h53_t1_story_ayoub.mp4",
+          "story_ayoub_part1_dur": 241.86,
+          "story_ayoub_darija_segments": [
+            [
+              249.0,
+              257.83,
+              "51:31"
+            ],
+            [
+              270.47,
+              277.17,
+              "51:32"
+            ],
+            [
+              285.69,
+              290.78,
+              "51:33"
+            ],
+            [
+              297.44,
+              305.76,
+              "51:34"
+            ],
+            [
+              313.03,
+              319.11,
+              "51:35"
+            ],
+            [
+              327.81,
+              334.31,
+              "51:36"
+            ],
+            [
+              345.37,
+              352.62,
+              "51:37"
+            ],
+            [
+              363.65,
+              372.29,
+              "51:38"
+            ],
+            [
+              380.0,
+              386.99,
+              "51:39"
+            ],
+            [
+              396.88,
+              405.43,
+              "51:40"
+            ],
+            [
+              414.43,
+              421.32,
+              "51:41"
+            ],
+            [
+              431.04,
+              440.92,
+              "51:42"
+            ],
+            [
+              449.01,
+              456.8,
+              "51:43"
+            ],
+            [
+              467.59,
+              476.02,
+              "51:44"
+            ],
+            [
+              485.94,
+              493.8,
+              "51:45"
+            ],
+            [
+              505.25,
+              513.01,
+              "51:46"
+            ],
+            [
+              523.78,
+              531.51,
+              "51:47"
+            ],
+            [
+              538.67,
+              547.04,
+              "51:48"
+            ],
+            [
+              556.5,
+              565.18,
+              "51:49"
+            ],
+            [
+              576.33,
+              585.73,
+              "51:50"
+            ],
+            [
+              598.4,
+              607.67,
+              "51:51"
+            ],
+            [
+              622.02,
+              628.78,
+              "51:52"
+            ],
+            [
+              637.6,
+              645.92,
+              "51:53"
+            ],
+            [
+              654.09,
+              663.47,
+              "51:54"
+            ],
+            [
+              672.6,
+              681.07,
               "51:55"
             ]
           ]
@@ -1086,10 +1948,159 @@
           ],
           "youtube_file": "h53_t2.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h53_t2.mp4",
+          "ayoub_part1_dur": 281.83,
+          "ayoub_darija_segments": [
+            [
+              291.21,
+              298.38,
+              "51:56"
+            ],
+            [
+              311.55,
+              320.29,
+              "51:57"
+            ],
+            [
+              328.34,
+              337.77,
+              "51:58"
+            ],
+            [
+              349.66,
+              359.36,
+              "51:59"
+            ],
+            [
+              369.1,
+              376.62,
+              "51:60"
+            ],
+            [
+              380.77,
+              388.74,
+              "52:1"
+            ],
+            [
+              394.8,
+              401.53,
+              "52:2"
+            ],
+            [
+              407.9,
+              413.47,
+              "52:3"
+            ],
+            [
+              418.35,
+              426.58,
+              "52:4"
+            ],
+            [
+              431.53,
+              437.51,
+              "52:5"
+            ],
+            [
+              442.9,
+              449.54,
+              "52:6"
+            ],
+            [
+              454.2,
+              460.88,
+              "52:7"
+            ],
+            [
+              465.4,
+              470.74,
+              "52:8"
+            ],
+            [
+              476.5,
+              482.74,
+              "52:9"
+            ],
+            [
+              487.15,
+              493.18,
+              "52:10"
+            ],
+            [
+              500.93,
+              505.75,
+              "52:11"
+            ],
+            [
+              513.66,
+              521.19,
+              "52:12"
+            ],
+            [
+              528.17,
+              534.23,
+              "52:13"
+            ],
+            [
+              544.88,
+              551.25,
+              "52:14"
+            ],
+            [
+              561.4,
+              568.68,
+              "52:15"
+            ],
+            [
+              588.7,
+              597.29,
+              "52:16"
+            ],
+            [
+              607.44,
+              615.79,
+              "52:17"
+            ],
+            [
+              629.05,
+              637.35,
+              "52:18"
+            ],
+            [
+              649.39,
+              656.74,
+              "52:19"
+            ],
+            [
+              670.07,
+              680.3,
+              "52:20"
+            ],
+            [
+              716.48,
+              730.04,
+              "52:21"
+            ],
+            [
+              741.62,
+              749.64,
+              "52:22"
+            ],
+            [
+              761.16,
+              769.11,
+              "52:23"
+            ]
+          ],
+          "youtube_ayoub_file": "h53_t2_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h53_t2_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         },
         {
           "hizb": 53,
@@ -1202,10 +2213,119 @@
           ],
           "youtube_file": "h53_t3.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h53_t3.mp4",
+          "ayoub_part1_dur": 223.45,
+          "ayoub_darija_segments": [
+            [
+              236.59,
+              244.77,
+              "52:24"
+            ],
+            [
+              255.36,
+              262.61,
+              "52:25"
+            ],
+            [
+              275.37,
+              282.88,
+              "52:26"
+            ],
+            [
+              292.75,
+              301.15,
+              "52:27"
+            ],
+            [
+              314.53,
+              323.4,
+              "52:28"
+            ],
+            [
+              336.33,
+              344.95,
+              "52:29"
+            ],
+            [
+              354.99,
+              361.97,
+              "52:30"
+            ],
+            [
+              372.7,
+              381.45,
+              "52:31"
+            ],
+            [
+              394.98,
+              405.23,
+              "52:32"
+            ],
+            [
+              414.79,
+              424.14,
+              "52:33"
+            ],
+            [
+              435.82,
+              443.21,
+              "52:34"
+            ],
+            [
+              451.81,
+              460.8,
+              "52:35"
+            ],
+            [
+              470.45,
+              478.63,
+              "52:36"
+            ],
+            [
+              489.81,
+              499.12,
+              "52:37"
+            ],
+            [
+              513.71,
+              523.46,
+              "52:38"
+            ],
+            [
+              530.0,
+              539.7,
+              "52:39"
+            ],
+            [
+              551.96,
+              563.11,
+              "52:40"
+            ],
+            [
+              570.47,
+              577.7,
+              "52:41"
+            ],
+            [
+              587.66,
+              598.58,
+              "52:42"
+            ],
+            [
+              613.28,
+              621.34,
+              "52:43"
+            ]
+          ],
+          "youtube_ayoub_file": "h53_t3_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h53_t3_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         },
         {
           "hizb": 53,
@@ -1373,10 +2493,174 @@
           ],
           "youtube_file": "h53_t4.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h53_t4.mp4",
+          "ayoub_part1_dur": 269.52,
+          "ayoub_darija_segments": [
+            [
+              286.27,
+              296.55,
+              "52:44"
+            ],
+            [
+              306.42,
+              315.38,
+              "52:45"
+            ],
+            [
+              328.04,
+              336.58,
+              "52:46"
+            ],
+            [
+              351.67,
+              361.43,
+              "52:47"
+            ],
+            [
+              375.04,
+              385.93,
+              "52:48"
+            ],
+            [
+              395.44,
+              403.82,
+              "52:49"
+            ],
+            [
+              408.11,
+              416.15,
+              "53:1"
+            ],
+            [
+              421.11,
+              430.61,
+              "53:2"
+            ],
+            [
+              435.4,
+              442.16,
+              "53:3"
+            ],
+            [
+              447.75,
+              454.89,
+              "53:4"
+            ],
+            [
+              459.07,
+              465.21,
+              "53:5"
+            ],
+            [
+              469.7,
+              478.31,
+              "53:6"
+            ],
+            [
+              482.51,
+              488.6,
+              "53:7"
+            ],
+            [
+              493.72,
+              501.22,
+              "53:8"
+            ],
+            [
+              506.23,
+              514.47,
+              "53:9"
+            ],
+            [
+              522.96,
+              531.55,
+              "53:10"
+            ],
+            [
+              536.09,
+              544.59,
+              "53:11"
+            ],
+            [
+              549.75,
+              556.04,
+              "53:12"
+            ],
+            [
+              560.87,
+              569.86,
+              "53:13"
+            ],
+            [
+              575.56,
+              583.11,
+              "53:14"
+            ],
+            [
+              590.09,
+              596.95,
+              "53:15"
+            ],
+            [
+              601.68,
+              610.43,
+              "53:16"
+            ],
+            [
+              615.05,
+              622.51,
+              "53:17"
+            ],
+            [
+              628.86,
+              637.3,
+              "53:18"
+            ],
+            [
+              642.28,
+              650.59,
+              "53:19"
+            ],
+            [
+              655.31,
+              663.41,
+              "53:20"
+            ],
+            [
+              669.32,
+              677.15,
+              "53:21"
+            ],
+            [
+              683.95,
+              689.69,
+              "53:22"
+            ],
+            [
+              746.46,
+              757.13,
+              "53:23"
+            ],
+            [
+              763.76,
+              771.98,
+              "53:24"
+            ],
+            [
+              777.12,
+              784.92,
+              "53:25"
+            ]
+          ],
+          "youtube_ayoub_file": "h53_t4_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h53_t4_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         },
         {
           "hizb": 53,
@@ -1494,10 +2778,124 @@
           ],
           "youtube_file": "h53_t5.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h53_t5.mp4",
+          "ayoub_part1_dur": 236.61,
+          "ayoub_darija_segments": [
+            [
+              259.89,
+              269.14,
+              "53:26"
+            ],
+            [
+              285.01,
+              294.34,
+              "53:27"
+            ],
+            [
+              312.51,
+              322.26,
+              "53:28"
+            ],
+            [
+              334.18,
+              345.42,
+              "53:29"
+            ],
+            [
+              363.81,
+              373.29,
+              "53:30"
+            ],
+            [
+              391.26,
+              403.37,
+              "53:31"
+            ],
+            [
+              447.84,
+              460.54,
+              "53:32"
+            ],
+            [
+              464.99,
+              470.92,
+              "53:33"
+            ],
+            [
+              476.14,
+              483.71,
+              "53:34"
+            ],
+            [
+              490.21,
+              497.62,
+              "53:35"
+            ],
+            [
+              503.59,
+              510.0,
+              "53:36"
+            ],
+            [
+              514.81,
+              522.21,
+              "53:37"
+            ],
+            [
+              528.99,
+              537.71,
+              "53:38"
+            ],
+            [
+              544.54,
+              550.01,
+              "53:39"
+            ],
+            [
+              555.5,
+              562.02,
+              "53:40"
+            ],
+            [
+              570.32,
+              577.27,
+              "53:41"
+            ],
+            [
+              583.97,
+              590.45,
+              "53:42"
+            ],
+            [
+              596.39,
+              603.51,
+              "53:43"
+            ],
+            [
+              609.23,
+              616.47,
+              "53:44"
+            ],
+            [
+              624.92,
+              632.48,
+              "53:45"
+            ],
+            [
+              637.46,
+              644.62,
+              "53:46"
+            ]
+          ],
+          "youtube_ayoub_file": "h53_t5_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h53_t5_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         },
         {
           "hizb": 53,
@@ -1635,10 +3033,144 @@
           ],
           "youtube_file": "h53_t6.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h53_t6.mp4",
+          "ayoub_part1_dur": 198.78,
+          "ayoub_darija_segments": [
+            [
+              205.89,
+              213.57,
+              "53:47"
+            ],
+            [
+              219.42,
+              228.24,
+              "53:48"
+            ],
+            [
+              233.54,
+              241.72,
+              "53:49"
+            ],
+            [
+              249.18,
+              256.62,
+              "53:50"
+            ],
+            [
+              262.12,
+              268.19,
+              "53:51"
+            ],
+            [
+              279.09,
+              286.27,
+              "53:52"
+            ],
+            [
+              290.09,
+              297.34,
+              "53:53"
+            ],
+            [
+              301.51,
+              307.32,
+              "53:54"
+            ],
+            [
+              314.5,
+              321.05,
+              "53:55"
+            ],
+            [
+              328.07,
+              335.84,
+              "53:56"
+            ],
+            [
+              338.79,
+              346.46,
+              "53:57"
+            ],
+            [
+              352.61,
+              359.51,
+              "53:58"
+            ],
+            [
+              366.29,
+              372.42,
+              "53:59"
+            ],
+            [
+              378.56,
+              385.36,
+              "53:60"
+            ],
+            [
+              391.14,
+              397.2,
+              "53:61"
+            ],
+            [
+              401.62,
+              409.02,
+              "53:62"
+            ],
+            [
+              415.37,
+              424.57,
+              "54:1"
+            ],
+            [
+              435.08,
+              444.24,
+              "54:2"
+            ],
+            [
+              457.78,
+              466.35,
+              "54:3"
+            ],
+            [
+              478.8,
+              486.29,
+              "54:4"
+            ],
+            [
+              494.78,
+              503.63,
+              "54:5"
+            ],
+            [
+              513.53,
+              523.12,
+              "54:6"
+            ],
+            [
+              536.3,
+              545.26,
+              "54:7"
+            ],
+            [
+              553.71,
+              563.06,
+              "54:8"
+            ],
+            [
+              575.62,
+              584.29,
+              "54:9"
+            ]
+          ],
+          "youtube_ayoub_file": "h53_t6_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h53_t6_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         },
         {
           "hizb": 53,
@@ -1786,10 +3318,154 @@
           ],
           "youtube_file": "h53_t7.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h53_t7.mp4",
+          "ayoub_part1_dur": 262.94,
+          "ayoub_darija_segments": [
+            [
+              274.57,
+              282.54,
+              "54:10"
+            ],
+            [
+              294.71,
+              303.51,
+              "54:11"
+            ],
+            [
+              317.67,
+              326.86,
+              "54:12"
+            ],
+            [
+              333.92,
+              342.69,
+              "54:13"
+            ],
+            [
+              351.98,
+              360.64,
+              "54:14"
+            ],
+            [
+              369.84,
+              378.18,
+              "54:15"
+            ],
+            [
+              382.5,
+              390.07,
+              "54:16"
+            ],
+            [
+              398.63,
+              406.1,
+              "54:17"
+            ],
+            [
+              413.26,
+              420.8,
+              "54:18"
+            ],
+            [
+              434.92,
+              443.83,
+              "54:19"
+            ],
+            [
+              455.99,
+              465.98,
+              "54:20"
+            ],
+            [
+              470.77,
+              477.01,
+              "54:21"
+            ],
+            [
+              485.72,
+              494.79,
+              "54:22"
+            ],
+            [
+              499.67,
+              508.33,
+              "54:23"
+            ],
+            [
+              528.9,
+              535.85,
+              "54:24"
+            ],
+            [
+              544.8,
+              552.95,
+              "54:25"
+            ],
+            [
+              559.14,
+              567.96,
+              "54:26"
+            ],
+            [
+              577.57,
+              587.97,
+              "54:27"
+            ],
+            [
+              601.0,
+              611.15,
+              "54:28"
+            ],
+            [
+              617.0,
+              625.57,
+              "54:29"
+            ],
+            [
+              630.17,
+              636.97,
+              "54:30"
+            ],
+            [
+              651.33,
+              661.97,
+              "54:31"
+            ],
+            [
+              670.18,
+              679.46,
+              "54:32"
+            ],
+            [
+              685.78,
+              692.61,
+              "54:33"
+            ],
+            [
+              708.97,
+              718.06,
+              "54:34"
+            ],
+            [
+              728.27,
+              736.59,
+              "54:35"
+            ],
+            [
+              746.4,
+              755.57,
+              "54:36"
+            ]
+          ],
+          "youtube_ayoub_file": "h53_t7_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h53_t7_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         },
         {
           "hizb": 53,
@@ -1897,10 +3573,114 @@
           ],
           "youtube_file": "h53_t8.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h53_t8.mp4",
+          "ayoub_part1_dur": 162.49,
+          "ayoub_darija_segments": [
+            [
+              175.95,
+              186.23,
+              "54:37"
+            ],
+            [
+              194.72,
+              202.62,
+              "54:38"
+            ],
+            [
+              206.33,
+              212.96,
+              "54:39"
+            ],
+            [
+              221.8,
+              230.62,
+              "54:40"
+            ],
+            [
+              238.45,
+              245.7,
+              "54:41"
+            ],
+            [
+              256.69,
+              266.04,
+              "54:42"
+            ],
+            [
+              280.34,
+              291.85,
+              "54:43"
+            ],
+            [
+              298.78,
+              306.05,
+              "54:44"
+            ],
+            [
+              311.67,
+              319.01,
+              "54:45"
+            ],
+            [
+              326.48,
+              335.04,
+              "54:46"
+            ],
+            [
+              342.89,
+              349.6,
+              "54:47"
+            ],
+            [
+              359.24,
+              367.98,
+              "54:48"
+            ],
+            [
+              374.12,
+              380.35,
+              "54:49"
+            ],
+            [
+              392.73,
+              400.1,
+              "54:50"
+            ],
+            [
+              409.28,
+              416.54,
+              "54:51"
+            ],
+            [
+              422.4,
+              429.11,
+              "54:52"
+            ],
+            [
+              436.19,
+              443.31,
+              "54:53"
+            ],
+            [
+              451.77,
+              459.55,
+              "54:54"
+            ],
+            [
+              467.48,
+              476.19,
+              "54:55"
+            ]
+          ],
+          "youtube_ayoub_file": "h53_t8_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h53_t8_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         }
       ]
     },
@@ -2119,6 +3899,211 @@
           ],
           "youtube_file": "h54_t1.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h54_t1.mp4",
+          "ayoub_part1_dur": 378.55,
+          "ayoub_darija_segments": [
+            [
+              383.46,
+              389.89,
+              "55:1"
+            ],
+            [
+              395.03,
+              401.82,
+              "55:2"
+            ],
+            [
+              408.41,
+              414.32,
+              "55:3"
+            ],
+            [
+              419.7,
+              425.93,
+              "55:4"
+            ],
+            [
+              432.31,
+              440.51,
+              "55:5"
+            ],
+            [
+              447.5,
+              456.34,
+              "55:6"
+            ],
+            [
+              464.64,
+              471.68,
+              "55:7"
+            ],
+            [
+              477.7,
+              483.88,
+              "55:8"
+            ],
+            [
+              492.74,
+              500.78,
+              "55:9"
+            ],
+            [
+              507.62,
+              514.2,
+              "55:10"
+            ],
+            [
+              524.24,
+              531.91,
+              "55:11"
+            ],
+            [
+              538.79,
+              547.01,
+              "55:12"
+            ],
+            [
+              556.23,
+              565.18,
+              "55:13"
+            ],
+            [
+              577.03,
+              583.88,
+              "55:14"
+            ],
+            [
+              597.81,
+              604.13,
+              "55:15"
+            ],
+            [
+              614.27,
+              618.17,
+              "55:16"
+            ],
+            [
+              624.96,
+              631.65,
+              "55:17"
+            ],
+            [
+              641.09,
+              646.56,
+              "55:18"
+            ],
+            [
+              652.63,
+              659.69,
+              "55:19"
+            ],
+            [
+              667.14,
+              675.04,
+              "55:20"
+            ],
+            [
+              684.38,
+              688.85,
+              "55:21"
+            ],
+            [
+              695.8,
+              704.5,
+              "55:22"
+            ],
+            [
+              714.29,
+              717.72,
+              "55:23"
+            ],
+            [
+              727.39,
+              736.32,
+              "55:24"
+            ],
+            [
+              746.33,
+              750.24,
+              "55:25"
+            ],
+            [
+              755.8,
+              761.15,
+              "55:26"
+            ],
+            [
+              769.66,
+              776.69,
+              "55:27"
+            ],
+            [
+              785.98,
+              789.09,
+              "55:28"
+            ],
+            [
+              799.87,
+              807.91,
+              "55:29"
+            ],
+            [
+              817.3,
+              821.54,
+              "55:30"
+            ],
+            [
+              827.83,
+              835.08,
+              "55:31"
+            ],
+            [
+              844.68,
+              847.3,
+              "55:32"
+            ],
+            [
+              873.7,
+              887.09,
+              "55:33"
+            ],
+            [
+              896.23,
+              899.44,
+              "55:34"
+            ],
+            [
+              914.6,
+              922.83,
+              "55:35"
+            ],
+            [
+              932.43,
+              935.35,
+              "55:36"
+            ],
+            [
+              948.23,
+              957.85,
+              "55:37"
+            ],
+            [
+              967.0,
+              969.34,
+              "55:38"
+            ],
+            [
+              986.02,
+              992.33,
+              "55:39"
+            ],
+            [
+              1002.01,
+              1004.98,
+              "55:40"
+            ]
+          ],
+          "youtube_ayoub_file": "h54_t1_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h54_t1_ayoub.mp4",
           "story_file": "h54_t1_story.mp4",
           "story_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h54_t1_story.mp4",
           "story_part1_dur": 332.7,
@@ -2321,6 +4306,211 @@
             [
               883.63,
               886.6,
+              "55:40"
+            ]
+          ],
+          "story_ayoub_file": "h54_t1_story_ayoub.mp4",
+          "story_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h54_t1_story_ayoub.mp4",
+          "story_ayoub_part1_dur": 378.55,
+          "story_ayoub_darija_segments": [
+            [
+              383.46,
+              389.89,
+              "55:1"
+            ],
+            [
+              395.03,
+              401.82,
+              "55:2"
+            ],
+            [
+              408.41,
+              414.32,
+              "55:3"
+            ],
+            [
+              419.7,
+              425.93,
+              "55:4"
+            ],
+            [
+              432.31,
+              440.51,
+              "55:5"
+            ],
+            [
+              447.5,
+              456.34,
+              "55:6"
+            ],
+            [
+              464.64,
+              471.68,
+              "55:7"
+            ],
+            [
+              477.7,
+              483.88,
+              "55:8"
+            ],
+            [
+              492.74,
+              500.78,
+              "55:9"
+            ],
+            [
+              507.62,
+              514.2,
+              "55:10"
+            ],
+            [
+              524.24,
+              531.91,
+              "55:11"
+            ],
+            [
+              538.79,
+              547.01,
+              "55:12"
+            ],
+            [
+              556.23,
+              565.18,
+              "55:13"
+            ],
+            [
+              577.03,
+              583.88,
+              "55:14"
+            ],
+            [
+              597.81,
+              604.13,
+              "55:15"
+            ],
+            [
+              614.27,
+              618.17,
+              "55:16"
+            ],
+            [
+              624.96,
+              631.65,
+              "55:17"
+            ],
+            [
+              641.09,
+              646.56,
+              "55:18"
+            ],
+            [
+              652.63,
+              659.69,
+              "55:19"
+            ],
+            [
+              667.14,
+              675.04,
+              "55:20"
+            ],
+            [
+              684.38,
+              688.85,
+              "55:21"
+            ],
+            [
+              695.8,
+              704.5,
+              "55:22"
+            ],
+            [
+              714.29,
+              717.72,
+              "55:23"
+            ],
+            [
+              727.39,
+              736.32,
+              "55:24"
+            ],
+            [
+              746.33,
+              750.24,
+              "55:25"
+            ],
+            [
+              755.8,
+              761.15,
+              "55:26"
+            ],
+            [
+              769.66,
+              776.69,
+              "55:27"
+            ],
+            [
+              785.98,
+              789.09,
+              "55:28"
+            ],
+            [
+              799.87,
+              807.91,
+              "55:29"
+            ],
+            [
+              817.3,
+              821.54,
+              "55:30"
+            ],
+            [
+              827.83,
+              835.08,
+              "55:31"
+            ],
+            [
+              844.68,
+              847.3,
+              "55:32"
+            ],
+            [
+              873.7,
+              887.09,
+              "55:33"
+            ],
+            [
+              896.23,
+              899.44,
+              "55:34"
+            ],
+            [
+              914.6,
+              922.83,
+              "55:35"
+            ],
+            [
+              932.43,
+              935.35,
+              "55:36"
+            ],
+            [
+              948.23,
+              957.85,
+              "55:37"
+            ],
+            [
+              967.0,
+              969.34,
+              "55:38"
+            ],
+            [
+              986.02,
+              992.33,
+              "55:39"
+            ],
+            [
+              1002.01,
+              1004.98,
               "55:40"
             ]
           ]
@@ -2526,10 +4716,209 @@
           ],
           "youtube_file": "h54_t2.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h54_t2.mp4",
+          "ayoub_part1_dur": 368.33,
+          "ayoub_darija_segments": [
+            [
+              380.64,
+              392.83,
+              "55:41"
+            ],
+            [
+              401.86,
+              404.84,
+              "55:42"
+            ],
+            [
+              414.4,
+              421.65,
+              "55:43"
+            ],
+            [
+              429.68,
+              437.57,
+              "55:44"
+            ],
+            [
+              446.62,
+              449.0,
+              "55:45"
+            ],
+            [
+              458.18,
+              466.3,
+              "55:46"
+            ],
+            [
+              475.46,
+              478.69,
+              "55:47"
+            ],
+            [
+              485.74,
+              491.34,
+              "55:48"
+            ],
+            [
+              501.86,
+              504.55,
+              "55:49"
+            ],
+            [
+              510.47,
+              517.48,
+              "55:50"
+            ],
+            [
+              527.05,
+              529.29,
+              "55:51"
+            ],
+            [
+              538.55,
+              544.32,
+              "55:52"
+            ],
+            [
+              553.49,
+              555.66,
+              "55:53"
+            ],
+            [
+              572.24,
+              583.63,
+              "55:54"
+            ],
+            [
+              592.84,
+              595.83,
+              "55:55"
+            ],
+            [
+              613.74,
+              623.24,
+              "55:56"
+            ],
+            [
+              633.48,
+              636.41,
+              "55:57"
+            ],
+            [
+              645.1,
+              651.63,
+              "55:58"
+            ],
+            [
+              661.15,
+              663.38,
+              "55:59"
+            ],
+            [
+              672.6,
+              681.77,
+              "55:60"
+            ],
+            [
+              691.46,
+              695.75,
+              "55:61"
+            ],
+            [
+              703.37,
+              710.73,
+              "55:62"
+            ],
+            [
+              720.26,
+              722.59,
+              "55:63"
+            ],
+            [
+              731.96,
+              737.82,
+              "55:64"
+            ],
+            [
+              747.11,
+              750.02,
+              "55:65"
+            ],
+            [
+              757.16,
+              763.44,
+              "55:66"
+            ],
+            [
+              772.82,
+              775.13,
+              "55:67"
+            ],
+            [
+              785.45,
+              791.94,
+              "55:68"
+            ],
+            [
+              801.31,
+              803.7,
+              "55:69"
+            ],
+            [
+              810.77,
+              816.17,
+              "55:70"
+            ],
+            [
+              825.2,
+              828.0,
+              "55:71"
+            ],
+            [
+              836.58,
+              843.07,
+              "55:72"
+            ],
+            [
+              853.06,
+              855.38,
+              "55:73"
+            ],
+            [
+              869.21,
+              875.09,
+              "55:74"
+            ],
+            [
+              884.42,
+              886.66,
+              "55:75"
+            ],
+            [
+              897.09,
+              903.72,
+              "55:76"
+            ],
+            [
+              913.16,
+              916.98,
+              "55:77"
+            ],
+            [
+              925.6,
+              934.42,
+              "55:78"
+            ]
+          ],
+          "youtube_ayoub_file": "h54_t2_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h54_t2_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         },
         {
           "hizb": 54,
@@ -2782,10 +5171,259 @@
           ],
           "youtube_file": "h54_t3.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h54_t3.mp4",
+          "ayoub_part1_dur": 339.65,
+          "ayoub_darija_segments": [
+            [
+              343.94,
+              351.33,
+              "56:1"
+            ],
+            [
+              355.54,
+              361.71,
+              "56:2"
+            ],
+            [
+              364.91,
+              372.18,
+              "56:3"
+            ],
+            [
+              376.7,
+              382.28,
+              "56:4"
+            ],
+            [
+              386.41,
+              392.47,
+              "56:5"
+            ],
+            [
+              400.56,
+              406.1,
+              "56:6"
+            ],
+            [
+              412.99,
+              419.38,
+              "56:7"
+            ],
+            [
+              427.69,
+              437.09,
+              "56:8"
+            ],
+            [
+              445.2,
+              454.24,
+              "56:9"
+            ],
+            [
+              460.1,
+              469.45,
+              "56:10"
+            ],
+            [
+              476.35,
+              481.63,
+              "56:11"
+            ],
+            [
+              488.98,
+              493.26,
+              "56:12"
+            ],
+            [
+              499.08,
+              504.18,
+              "56:13"
+            ],
+            [
+              510.21,
+              516.56,
+              "56:14"
+            ],
+            [
+              521.32,
+              526.94,
+              "56:15"
+            ],
+            [
+              533.39,
+              540.08,
+              "56:16"
+            ],
+            [
+              548.05,
+              555.07,
+              "56:17"
+            ],
+            [
+              565.9,
+              573.38,
+              "56:18"
+            ],
+            [
+              581.45,
+              588.5,
+              "56:19"
+            ],
+            [
+              597.27,
+              603.09,
+              "56:20"
+            ],
+            [
+              611.1,
+              616.78,
+              "56:21"
+            ],
+            [
+              620.8,
+              624.96,
+              "56:22"
+            ],
+            [
+              631.43,
+              639.22,
+              "56:23"
+            ],
+            [
+              648.37,
+              655.04,
+              "56:24"
+            ],
+            [
+              662.95,
+              670.35,
+              "56:25"
+            ],
+            [
+              677.46,
+              683.22,
+              "56:26"
+            ],
+            [
+              691.87,
+              698.71,
+              "56:27"
+            ],
+            [
+              704.71,
+              709.78,
+              "56:28"
+            ],
+            [
+              716.44,
+              721.54,
+              "56:29"
+            ],
+            [
+              727.8,
+              731.96,
+              "56:30"
+            ],
+            [
+              740.05,
+              744.97,
+              "56:31"
+            ],
+            [
+              749.66,
+              753.57,
+              "56:32"
+            ],
+            [
+              759.31,
+              766.33,
+              "56:33"
+            ],
+            [
+              770.81,
+              775.55,
+              "56:34"
+            ],
+            [
+              787.9,
+              794.34,
+              "56:35"
+            ],
+            [
+              799.44,
+              803.69,
+              "56:36"
+            ],
+            [
+              807.22,
+              813.46,
+              "56:37"
+            ],
+            [
+              818.49,
+              823.6,
+              "56:38"
+            ],
+            [
+              830.02,
+              834.69,
+              "56:39"
+            ],
+            [
+              841.09,
+              847.3,
+              "56:40"
+            ],
+            [
+              857.02,
+              863.82,
+              "56:41"
+            ],
+            [
+              869.75,
+              875.27,
+              "56:42"
+            ],
+            [
+              882.75,
+              887.0,
+              "56:43"
+            ],
+            [
+              893.01,
+              897.58,
+              "56:44"
+            ],
+            [
+              906.0,
+              913.6,
+              "56:45"
+            ],
+            [
+              922.16,
+              928.15,
+              "56:46"
+            ],
+            [
+              944.11,
+              952.26,
+              "56:47"
+            ],
+            [
+              959.45,
+              963.34,
+              "56:48"
+            ]
+          ],
+          "youtube_ayoub_file": "h54_t3_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h54_t3_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         },
         {
           "hizb": 54,
@@ -2928,10 +5566,149 @@
           ],
           "youtube_file": "h54_t4.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h54_t4.mp4",
+          "ayoub_part1_dur": 233.61,
+          "ayoub_darija_segments": [
+            [
+              241.49,
+              247.92,
+              "56:49"
+            ],
+            [
+              257.14,
+              263.48,
+              "56:50"
+            ],
+            [
+              276.86,
+              281.07,
+              "56:51"
+            ],
+            [
+              290.93,
+              295.72,
+              "56:52"
+            ],
+            [
+              301.15,
+              306.36,
+              "56:53"
+            ],
+            [
+              313.21,
+              318.39,
+              "56:54"
+            ],
+            [
+              324.48,
+              331.35,
+              "56:55"
+            ],
+            [
+              337.0,
+              342.94,
+              "56:56"
+            ],
+            [
+              350.9,
+              359.04,
+              "56:57"
+            ],
+            [
+              366.02,
+              372.53,
+              "56:58"
+            ],
+            [
+              382.28,
+              388.34,
+              "56:59"
+            ],
+            [
+              398.55,
+              404.54,
+              "56:60"
+            ],
+            [
+              417.74,
+              424.02,
+              "56:61"
+            ],
+            [
+              434.29,
+              443.56,
+              "56:62"
+            ],
+            [
+              450.39,
+              457.5,
+              "56:63"
+            ],
+            [
+              467.38,
+              471.74,
+              "56:64"
+            ],
+            [
+              482.99,
+              491.19,
+              "56:65"
+            ],
+            [
+              497.11,
+              501.23,
+              "56:66"
+            ],
+            [
+              506.83,
+              510.63,
+              "56:67"
+            ],
+            [
+              519.48,
+              524.99,
+              "56:68"
+            ],
+            [
+              537.42,
+              543.39,
+              "56:69"
+            ],
+            [
+              554.59,
+              561.07,
+              "56:70"
+            ],
+            [
+              569.13,
+              575.85,
+              "56:71"
+            ],
+            [
+              588.96,
+              594.17,
+              "56:72"
+            ],
+            [
+              604.66,
+              612.2,
+              "56:73"
+            ],
+            [
+              618.81,
+              625.89,
+              "56:74"
+            ]
+          ],
+          "youtube_ayoub_file": "h54_t4_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h54_t4_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         },
         {
           "hizb": 54,
@@ -3084,10 +5861,159 @@
           ],
           "youtube_file": "h54_t5.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h54_t5.mp4",
+          "ayoub_part1_dur": 302.07,
+          "ayoub_darija_segments": [
+            [
+              311.65,
+              320.35,
+              "56:75"
+            ],
+            [
+              329.45,
+              334.66,
+              "56:76"
+            ],
+            [
+              343.35,
+              348.62,
+              "56:77"
+            ],
+            [
+              355.23,
+              360.07,
+              "56:78"
+            ],
+            [
+              368.7,
+              375.68,
+              "56:79"
+            ],
+            [
+              384.23,
+              389.64,
+              "56:80"
+            ],
+            [
+              398.49,
+              404.04,
+              "56:81"
+            ],
+            [
+              412.35,
+              420.43,
+              "56:82"
+            ],
+            [
+              428.41,
+              434.24,
+              "56:83"
+            ],
+            [
+              443.85,
+              450.97,
+              "56:84"
+            ],
+            [
+              460.73,
+              467.72,
+              "56:85"
+            ],
+            [
+              477.74,
+              484.36,
+              "56:86"
+            ],
+            [
+              494.91,
+              502.0,
+              "56:87"
+            ],
+            [
+              511.65,
+              515.34,
+              "56:88"
+            ],
+            [
+              524.79,
+              530.14,
+              "56:89"
+            ],
+            [
+              540.68,
+              544.14,
+              "56:90"
+            ],
+            [
+              551.14,
+              557.56,
+              "56:91"
+            ],
+            [
+              572.5,
+              576.25,
+              "56:92"
+            ],
+            [
+              582.59,
+              586.18,
+              "56:93"
+            ],
+            [
+              592.11,
+              595.18,
+              "56:94"
+            ],
+            [
+              603.54,
+              609.99,
+              "56:95"
+            ],
+            [
+              617.53,
+              623.23,
+              "56:96"
+            ],
+            [
+              633.16,
+              642.04,
+              "57:1"
+            ],
+            [
+              654.78,
+              660.6,
+              "57:2"
+            ],
+            [
+              671.85,
+              682.31,
+              "57:3"
+            ],
+            [
+              719.18,
+              740.09,
+              "57:4"
+            ],
+            [
+              750.99,
+              757.03,
+              "57:5"
+            ],
+            [
+              774.44,
+              785.01,
+              "57:6"
+            ]
+          ],
+          "youtube_ayoub_file": "h54_t5_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h54_t5_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         },
         {
           "hizb": 54,
@@ -3145,10 +6071,64 @@
           ],
           "youtube_file": "h54_t6.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h54_t6.mp4",
+          "ayoub_part1_dur": 294.02,
+          "ayoub_darija_segments": [
+            [
+              321.23,
+              333.21,
+              "57:7"
+            ],
+            [
+              353.06,
+              360.39,
+              "57:8"
+            ],
+            [
+              386.92,
+              396.49,
+              "57:9"
+            ],
+            [
+              445.21,
+              459.97,
+              "57:10"
+            ],
+            [
+              476.7,
+              485.38,
+              "57:11"
+            ],
+            [
+              523.3,
+              537.11,
+              "57:12"
+            ],
+            [
+              592.09,
+              612.04,
+              "57:13"
+            ],
+            [
+              653.79,
+              668.04,
+              "57:14"
+            ],
+            [
+              688.41,
+              695.46,
+              "57:15"
+            ]
+          ],
+          "youtube_ayoub_file": "h54_t6_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h54_t6_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         },
         {
           "hizb": 54,
@@ -3191,10 +6171,49 @@
           ],
           "youtube_file": "h54_t7.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h54_t7.mp4",
+          "ayoub_part1_dur": 225.31,
+          "ayoub_darija_segments": [
+            [
+              266.48,
+              281.65,
+              "57:16"
+            ],
+            [
+              301.06,
+              311.52,
+              "57:17"
+            ],
+            [
+              331.69,
+              342.62,
+              "57:18"
+            ],
+            [
+              378.36,
+              390.59,
+              "57:19"
+            ],
+            [
+              462.5,
+              483.5,
+              "57:20"
+            ],
+            [
+              520.57,
+              530.58,
+              "57:21"
+            ]
+          ],
+          "youtube_ayoub_file": "h54_t7_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h54_t7_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         },
         {
           "hizb": 54,
@@ -3247,10 +6266,59 @@
           ],
           "youtube_file": "h54_t8.mp4",
           "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h54_t8.mp4",
+          "ayoub_part1_dur": 277.4,
+          "ayoub_darija_segments": [
+            [
+              306.96,
+              318.8,
+              "57:22"
+            ],
+            [
+              339.14,
+              351.59,
+              "57:23"
+            ],
+            [
+              369.84,
+              378.48,
+              "57:24"
+            ],
+            [
+              423.41,
+              441.15,
+              "57:25"
+            ],
+            [
+              468.55,
+              477.06,
+              "57:26"
+            ],
+            [
+              550.31,
+              563.94,
+              "57:27"
+            ],
+            [
+              598.3,
+              611.84,
+              "57:28"
+            ],
+            [
+              641.23,
+              655.24,
+              "57:29"
+            ]
+          ],
+          "youtube_ayoub_file": "h54_t8_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h54_t8_ayoub.mp4",
           "story_file": "",
           "story_cdn": "",
           "story_part1_dur": 0.0,
-          "story_darija_segments": []
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
         }
       ]
     }

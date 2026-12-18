@@ -39,5 +39,7 @@ def api_playlist() -> Response:
     for h_obj in data.get("hizbs") or []:
         for th in h_obj.get("thomons") or []:
             th["youtube_url"] = th.get("youtube_cdn") or ""
+            th["youtube_ayoub_url"] = th.get("youtube_ayoub_cdn") or ""
             th["story_url"] = th.get("story_cdn") or ""
+            th["story_ayoub_url"] = th.get("story_ayoub_cdn") or ""
     return JSONResponse(data, headers={"Cache-Control": "no-cache, must-revalidate"})
