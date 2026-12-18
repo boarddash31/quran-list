@@ -6321,6 +6321,952 @@
           "story_ayoub_darija_segments": []
         }
       ]
+    },
+    {
+      "hizb": 55,
+      "label": "الحزب ٥٥",
+      "thomons": [
+        {
+          "hizb": 55,
+          "thomon": 1,
+          "title": "قَدْ سَمِعَ اللَّهُ وَالظِّهَارُ وَعِلْمُ النَّجْوَى (المجادلة ١–٧)",
+          "sura_range": "المُجَادِلَة ١–٧",
+          "ayah_count": 7,
+          "part1_dur": 239.65,
+          "darija_segments": [
+            [
+              258.47,
+              272.36,
+              "58:1"
+            ],
+            [
+              310.22,
+              322.33,
+              "58:2"
+            ],
+            [
+              353.11,
+              363.57,
+              "58:3"
+            ],
+            [
+              395.77,
+              408.21,
+              "58:4"
+            ],
+            [
+              437.79,
+              447.8,
+              "58:5"
+            ],
+            [
+              467.64,
+              478.12,
+              "58:6"
+            ],
+            [
+              535.12,
+              550.11,
+              "58:7"
+            ]
+          ],
+          "youtube_file": "h55_t1.mp4",
+          "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h55_t1.mp4",
+          "ayoub_part1_dur": 229.61,
+          "ayoub_darija_segments": [
+            [
+              251.04,
+              264.94,
+              "58:1"
+            ],
+            [
+              301.08,
+              313.19,
+              "58:2"
+            ],
+            [
+              343.8,
+              354.26,
+              "58:3"
+            ],
+            [
+              388.86,
+              401.31,
+              "58:4"
+            ],
+            [
+              433.37,
+              443.38,
+              "58:5"
+            ],
+            [
+              464.31,
+              474.79,
+              "58:6"
+            ],
+            [
+              522.53,
+              537.51,
+              "58:7"
+            ]
+          ],
+          "youtube_ayoub_file": "h55_t1_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h55_t1_ayoub.mp4",
+          "story_file": "",
+          "story_cdn": "",
+          "story_part1_dur": 0.0,
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
+        },
+        {
+          "hizb": 55,
+          "thomon": 2,
+          "title": "آدَابُ النَّجْوَى وَالمَجَالِسِ وَمُنَاجَاةُ الرَّسُولِ ﷺ (المجادلة ٨–١٣)",
+          "sura_range": "المُجَادِلَة ٨–١٣",
+          "ayah_count": 6,
+          "part1_dur": 215.38,
+          "darija_segments": [
+            [
+              263.44,
+              278.7,
+              "58:8"
+            ],
+            [
+              309.16,
+              323.25,
+              "58:9"
+            ],
+            [
+              347.14,
+              359.25,
+              "58:10"
+            ],
+            [
+              399.17,
+              413.13,
+              "58:11"
+            ],
+            [
+              441.57,
+              454.96,
+              "58:12"
+            ],
+            [
+              488.79,
+              501.51,
+              "58:13"
+            ]
+          ],
+          "youtube_file": "h55_t2.mp4",
+          "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h55_t2.mp4",
+          "ayoub_part1_dur": 208.29,
+          "ayoub_darija_segments": [
+            [
+              268.91,
+              284.18,
+              "58:8"
+            ],
+            [
+              314.99,
+              329.08,
+              "58:9"
+            ],
+            [
+              353.33,
+              365.43,
+              "58:10"
+            ],
+            [
+              401.76,
+              415.72,
+              "58:11"
+            ],
+            [
+              443.59,
+              456.98,
+              "58:12"
+            ],
+            [
+              485.55,
+              498.26,
+              "58:13"
+            ]
+          ],
+          "youtube_ayoub_file": "h55_t2_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h55_t2_ayoub.mp4",
+          "story_file": "",
+          "story_cdn": "",
+          "story_part1_dur": 0.0,
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
+        },
+        {
+          "hizb": 55,
+          "thomon": 3,
+          "title": "حِزْبُ الشَّيْطَانِ وَحِزْبُ اللَّهِ وَمَطْلَعُ الحَشْرِ (المجادلة ١٤ – الحشر ٢)",
+          "sura_range": "المُجَادِلَة ١٤ ← الحَشْر ٢",
+          "ayah_count": 11,
+          "part1_dur": 296.23,
+          "darija_segments": [
+            [
+              313.03,
+              326.08,
+              "58:14"
+            ],
+            [
+              338.86,
+              345.52,
+              "58:15"
+            ],
+            [
+              360.54,
+              369.43,
+              "58:16"
+            ],
+            [
+              393.77,
+              402.86,
+              "58:17"
+            ],
+            [
+              425.82,
+              435.57,
+              "58:18"
+            ],
+            [
+              460.35,
+              470.2,
+              "58:19"
+            ],
+            [
+              484.79,
+              492.95,
+              "58:20"
+            ],
+            [
+              503.43,
+              510.64,
+              "58:21"
+            ],
+            [
+              603.12,
+              619.24,
+              "58:22"
+            ],
+            [
+              628.65,
+              637.03,
+              "59:1"
+            ],
+            [
+              674.49,
+              686.94,
+              "59:2"
+            ]
+          ],
+          "youtube_file": "h55_t3.mp4",
+          "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h55_t3.mp4",
+          "ayoub_part1_dur": 287.8,
+          "ayoub_darija_segments": [
+            [
+              306.17,
+              319.22,
+              "58:14"
+            ],
+            [
+              332.23,
+              338.89,
+              "58:15"
+            ],
+            [
+              355.03,
+              363.92,
+              "58:16"
+            ],
+            [
+              384.7,
+              393.78,
+              "58:17"
+            ],
+            [
+              417.7,
+              427.45,
+              "58:18"
+            ],
+            [
+              453.93,
+              463.78,
+              "58:19"
+            ],
+            [
+              480.44,
+              488.59,
+              "58:20"
+            ],
+            [
+              500.17,
+              507.38,
+              "58:21"
+            ],
+            [
+              590.38,
+              606.51,
+              "58:22"
+            ],
+            [
+              617.4,
+              625.78,
+              "59:1"
+            ],
+            [
+              666.48,
+              678.94,
+              "59:2"
+            ]
+          ],
+          "youtube_ayoub_file": "h55_t3_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h55_t3_ayoub.mp4",
+          "story_file": "",
+          "story_cdn": "",
+          "story_part1_dur": 0.0,
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
+        },
+        {
+          "hizb": 55,
+          "thomon": 4,
+          "title": "الرُّعْبُ وَالفَيْءُ وَالمُهَاجِرُونَ وَالأَنْصَارُ (الحشر ٢ب–١٠)",
+          "sura_range": "الحَشْر ٢–١٠",
+          "ayah_count": 9,
+          "part1_dur": 292.99,
+          "darija_segments": [
+            [
+              312.73,
+              327.09,
+              "59:2b"
+            ],
+            [
+              346.91,
+              357.35,
+              "59:3"
+            ],
+            [
+              377.63,
+              386.47,
+              "59:4"
+            ],
+            [
+              403.89,
+              412.92,
+              "59:5"
+            ],
+            [
+              449.86,
+              460.31,
+              "59:6"
+            ],
+            [
+              516.81,
+              533.08,
+              "59:7"
+            ],
+            [
+              560.7,
+              571.92,
+              "59:8"
+            ],
+            [
+              617.0,
+              632.26,
+              "59:9"
+            ],
+            [
+              673.44,
+              684.57,
+              "59:10"
+            ]
+          ],
+          "youtube_file": "h55_t4.mp4",
+          "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h55_t4.mp4",
+          "ayoub_part1_dur": 299.28,
+          "ayoub_darija_segments": [
+            [
+              314.56,
+              328.92,
+              "59:2b"
+            ],
+            [
+              347.37,
+              357.82,
+              "59:3"
+            ],
+            [
+              380.88,
+              389.72,
+              "59:4"
+            ],
+            [
+              407.33,
+              416.36,
+              "59:5"
+            ],
+            [
+              461.56,
+              472.01,
+              "59:6"
+            ],
+            [
+              528.89,
+              545.16,
+              "59:7"
+            ],
+            [
+              581.72,
+              592.93,
+              "59:8"
+            ],
+            [
+              642.99,
+              658.26,
+              "59:9"
+            ],
+            [
+              694.49,
+              705.61,
+              "59:10"
+            ]
+          ],
+          "youtube_ayoub_file": "h55_t4_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h55_t4_ayoub.mp4",
+          "story_file": "",
+          "story_cdn": "",
+          "story_part1_dur": 0.0,
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
+        },
+        {
+          "hizb": 55,
+          "thomon": 5,
+          "title": "خِذْلَانُ المُنَافِقِينَ وَخَشْيَةُ الجَبَلِ وَالأَسْمَاءُ الحُسْنَى (الحشر ١١–٢٤)",
+          "sura_range": "الحَشْر ١١–٢٤",
+          "ayah_count": 14,
+          "part1_dur": 324.96,
+          "darija_segments": [
+            [
+              365.9,
+              380.0,
+              "59:11"
+            ],
+            [
+              401.9,
+              412.01,
+              "59:12"
+            ],
+            [
+              429.89,
+              438.09,
+              "59:13"
+            ],
+            [
+              468.97,
+              481.15,
+              "59:14"
+            ],
+            [
+              493.85,
+              504.78,
+              "59:15"
+            ],
+            [
+              526.06,
+              536.62,
+              "59:16"
+            ],
+            [
+              555.46,
+              563.47,
+              "59:17"
+            ],
+            [
+              589.05,
+              599.74,
+              "59:18"
+            ],
+            [
+              617.52,
+              625.84,
+              "59:19"
+            ],
+            [
+              645.26,
+              651.98,
+              "59:20"
+            ],
+            [
+              675.4,
+              686.17,
+              "59:21"
+            ],
+            [
+              701.93,
+              709.08,
+              "59:22"
+            ],
+            [
+              731.9,
+              743.72,
+              "59:23"
+            ],
+            [
+              763.96,
+              774.59,
+              "59:24"
+            ]
+          ],
+          "youtube_file": "h55_t5.mp4",
+          "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h55_t5.mp4",
+          "ayoub_part1_dur": 333.09,
+          "ayoub_darija_segments": [
+            [
+              379.0,
+              393.1,
+              "59:11"
+            ],
+            [
+              415.22,
+              425.33,
+              "59:12"
+            ],
+            [
+              444.25,
+              452.45,
+              "59:13"
+            ],
+            [
+              485.39,
+              497.56,
+              "59:14"
+            ],
+            [
+              511.1,
+              522.04,
+              "59:15"
+            ],
+            [
+              555.8,
+              566.36,
+              "59:16"
+            ],
+            [
+              584.41,
+              592.42,
+              "59:17"
+            ],
+            [
+              618.2,
+              628.9,
+              "59:18"
+            ],
+            [
+              645.83,
+              654.15,
+              "59:19"
+            ],
+            [
+              673.89,
+              680.6,
+              "59:20"
+            ],
+            [
+              707.35,
+              718.12,
+              "59:21"
+            ],
+            [
+              731.99,
+              739.15,
+              "59:22"
+            ],
+            [
+              762.38,
+              774.2,
+              "59:23"
+            ],
+            [
+              795.59,
+              806.23,
+              "59:24"
+            ]
+          ],
+          "youtube_ayoub_file": "h55_t5_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h55_t5_ayoub.mp4",
+          "story_file": "",
+          "story_cdn": "",
+          "story_part1_dur": 0.0,
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
+        },
+        {
+          "hizb": 55,
+          "thomon": 6,
+          "title": "النَّهْيُ عَنْ مُوَالَاةِ الأَعْدَاءِ وَأُسْوَةُ إِبْرَاهِيمَ (الممتحنة ١–٦)",
+          "sura_range": "المُمْتَحَنَة ١–٦",
+          "ayah_count": 6,
+          "part1_dur": 262.95,
+          "darija_segments": [
+            [
+              348.58,
+              363.23,
+              "60:1"
+            ],
+            [
+              389.73,
+              399.51,
+              "60:2"
+            ],
+            [
+              419.81,
+              428.4,
+              "60:3"
+            ],
+            [
+              512.2,
+              531.21,
+              "60:4"
+            ],
+            [
+              546.63,
+              554.93,
+              "60:5"
+            ],
+            [
+              577.61,
+              587.2,
+              "60:6"
+            ]
+          ],
+          "youtube_file": "h55_t6.mp4",
+          "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h55_t6.mp4",
+          "ayoub_part1_dur": 264.2,
+          "ayoub_darija_segments": [
+            [
+              352.19,
+              366.84,
+              "60:1"
+            ],
+            [
+              389.68,
+              399.47,
+              "60:2"
+            ],
+            [
+              419.64,
+              428.22,
+              "60:3"
+            ],
+            [
+              516.69,
+              535.7,
+              "60:4"
+            ],
+            [
+              554.03,
+              562.33,
+              "60:5"
+            ],
+            [
+              582.66,
+              592.25,
+              "60:6"
+            ]
+          ],
+          "youtube_ayoub_file": "h55_t6_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h55_t6_ayoub.mp4",
+          "story_file": "",
+          "story_cdn": "",
+          "story_part1_dur": 0.0,
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
+        },
+        {
+          "hizb": 55,
+          "thomon": 7,
+          "title": "البِرُّ وَالقِسْطُ وَأَحْكَامُ المُهَاجِرَاتِ وَالبَيْعَةِ (الممتحنة ٧–١٣)",
+          "sura_range": "المُمْتَحَنَة ٧–١٣",
+          "ayah_count": 7,
+          "part1_dur": 311.41,
+          "darija_segments": [
+            [
+              330.26,
+              341.65,
+              "60:7"
+            ],
+            [
+              369.27,
+              382.24,
+              "60:8"
+            ],
+            [
+              414.74,
+              427.8,
+              "60:9"
+            ],
+            [
+              531.4,
+              551.42,
+              "60:10"
+            ],
+            [
+              584.28,
+              595.67,
+              "60:11"
+            ],
+            [
+              662.67,
+              678.86,
+              "60:12"
+            ],
+            [
+              700.78,
+              710.54,
+              "60:13"
+            ]
+          ],
+          "youtube_file": "h55_t7.mp4",
+          "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h55_t7.mp4",
+          "ayoub_part1_dur": 285.22,
+          "ayoub_darija_segments": [
+            [
+              307.32,
+              318.72,
+              "60:7"
+            ],
+            [
+              345.35,
+              358.31,
+              "60:8"
+            ],
+            [
+              388.94,
+              402.0,
+              "60:9"
+            ],
+            [
+              493.29,
+              513.31,
+              "60:10"
+            ],
+            [
+              543.83,
+              555.22,
+              "60:11"
+            ],
+            [
+              618.5,
+              634.69,
+              "60:12"
+            ],
+            [
+              655.58,
+              665.34,
+              "60:13"
+            ]
+          ],
+          "youtube_ayoub_file": "h55_t7_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h55_t7_ayoub.mp4",
+          "story_file": "",
+          "story_cdn": "",
+          "story_part1_dur": 0.0,
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
+        },
+        {
+          "hizb": 55,
+          "thomon": 8,
+          "title": "سُورَةُ الصَّفِّ: الصِّدْقُ وَالبُنْيَانُ وَبِشَارَةُ أَحْمَدَ وَالنَّصْرُ (الصف ١–١٤)",
+          "sura_range": "الصَّفّ ١–١٤",
+          "ayah_count": 14,
+          "part1_dur": 316.24,
+          "darija_segments": [
+            [
+              326.53,
+              334.99,
+              "61:1"
+            ],
+            [
+              346.57,
+              353.85,
+              "61:2"
+            ],
+            [
+              362.25,
+              367.53,
+              "61:3"
+            ],
+            [
+              382.39,
+              390.99,
+              "61:4"
+            ],
+            [
+              417.59,
+              427.92,
+              "61:5"
+            ],
+            [
+              473.52,
+              487.16,
+              "61:6"
+            ],
+            [
+              504.02,
+              512.3,
+              "61:7"
+            ],
+            [
+              526.86,
+              535.83,
+              "61:8"
+            ],
+            [
+              551.07,
+              559.25,
+              "61:9"
+            ],
+            [
+              576.47,
+              582.5,
+              "61:10"
+            ],
+            [
+              602.28,
+              611.18,
+              "61:11"
+            ],
+            [
+              635.7,
+              644.97,
+              "61:12"
+            ],
+            [
+              657.46,
+              664.23,
+              "61:13"
+            ],
+            [
+              725.13,
+              738.34,
+              "61:14"
+            ]
+          ],
+          "youtube_file": "h55_t8.mp4",
+          "youtube_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h55_t8.mp4",
+          "ayoub_part1_dur": 318.17,
+          "ayoub_darija_segments": [
+            [
+              329.86,
+              338.32,
+              "61:1"
+            ],
+            [
+              348.63,
+              355.91,
+              "61:2"
+            ],
+            [
+              365.61,
+              370.9,
+              "61:3"
+            ],
+            [
+              388.64,
+              397.23,
+              "61:4"
+            ],
+            [
+              423.1,
+              433.44,
+              "61:5"
+            ],
+            [
+              482.4,
+              496.05,
+              "61:6"
+            ],
+            [
+              515.52,
+              523.8,
+              "61:7"
+            ],
+            [
+              537.63,
+              546.6,
+              "61:8"
+            ],
+            [
+              562.7,
+              570.88,
+              "61:9"
+            ],
+            [
+              588.34,
+              594.37,
+              "61:10"
+            ],
+            [
+              616.1,
+              625.0,
+              "61:11"
+            ],
+            [
+              647.9,
+              657.16,
+              "61:12"
+            ],
+            [
+              673.69,
+              680.45,
+              "61:13"
+            ],
+            [
+              739.94,
+              753.15,
+              "61:14"
+            ]
+          ],
+          "youtube_ayoub_file": "h55_t8_ayoub.mp4",
+          "youtube_ayoub_cdn": "https://github.com/boarddash31/quran-list/releases/download/v1/h55_t8_ayoub.mp4",
+          "story_file": "",
+          "story_cdn": "",
+          "story_part1_dur": 0.0,
+          "story_darija_segments": [],
+          "story_ayoub_file": "",
+          "story_ayoub_cdn": "",
+          "story_ayoub_part1_dur": 0.0,
+          "story_ayoub_darija_segments": []
+        }
+      ]
     }
   ],
   "cdn_base": "https://github.com/boarddash31/quran-list/releases/download/v1"

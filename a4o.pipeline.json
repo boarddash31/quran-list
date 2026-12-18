@@ -1,5 +1,5 @@
 {
   "health_path": "/health",
   "database": false,
-  "test_cmd": "python -c \"import json, pathlib, server; d = json.loads(pathlib.Path('data/playlist_manifest.json').read_text(encoding='utf-8')); assert len(d['hizbs']) == 3 and sum(len(h['thomons']) for h in d['hizbs']) == 24; print('QURAN-LIST SMOKE OK')\""
+  "test_cmd": "python -c \"import json, pathlib, server; d = json.loads(pathlib.Path('data/playlist_manifest.json').read_text(encoding='utf-8')); assert len(d['hizbs']) == 4 and sum(len(h['thomons']) for h in d['hizbs']) == 32; print('QURAN-LIST SMOKE OK')\""
 }
