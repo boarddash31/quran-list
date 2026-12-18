@@ -313,7 +313,7 @@
         </select>
         <button class="ctl-pill on" id="btn-loop" title="تغيير وضع التكرار وتشغيل القائمة">🔁 كل القائمة</button>
         <button class="ctl-pill" id="btn-theme" title="الوضع الليلي / النهاري">🌙</button>
-        <a class="ctl-pill" id="link-mushaf" href="https://quran.a4o.uk/" title="العودة لصفحة المصحف والخرائط">📖 المصحف</a>
+        <a class="ctl-pill" id="link-mushaf" href="https://quran.a4o.uk/" title="الفتح في المصحف بالتلاوة والتظليل بدون فيديو">📖 المصحف (بلا فيديو)</a>
       </div>
     </div>
     <nav class="thomons-strip" id="thomons-strip" aria-label="أثمان الحزب"></nav>
@@ -561,6 +561,19 @@
       syncUrlAndPrefs();
     }
 
+    function updateMushafLink() {
+      const lm = $("link-mushaf");
+      if (!lm) return;
+      const isSameOrigin = location.hostname === "127.0.0.1" || location.hostname === "localhost" || location.hostname === "quran.a4o.uk";
+      const mUrl = new URL(isSameOrigin ? "/" : "https://quran.a4o.uk/", location.origin);
+      mUrl.searchParams.set("hizb", st.hizb);
+      mUrl.searchParams.set("thomon", st.thomon);
+      mUrl.searchParams.set("reciter", st.reciter);
+      mUrl.searchParams.set("layout", "pair");
+      mUrl.searchParams.set("play", "pair");
+      lm.href = mUrl.toString();
+    }
+
     function syncUrlAndPrefs() {
       const url = new URL(location.href);
       url.searchParams.set("hizb", st.hizb);
@@ -574,6 +587,7 @@
       if (st.loopMode !== "all") url.searchParams.set("loop", st.loopMode);
       else url.searchParams.delete("loop");
       history.replaceState(null, "", url.toString());
+      updateMushafLink();
       savePrefs();
     }
 
@@ -697,12 +711,7 @@
     async function boot() {
       loadPrefs();
       applyTheme();
-      const lm = $("link-mushaf");
-      if (location.hostname === "127.0.0.1" || location.hostname === "localhost" || location.hostname === "quran.a4o.uk") {
-        lm.href = "/";
-      } else {
-        lm.href = "https://quran.a4o.uk/";
-      }
+      updateMushafLink();
 
       const res = await fetch("/api/playlist", { cache: "no-store" });
       const data = await res.json();
